@@ -1,0 +1,79 @@
+[0.105s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/mp4d/ros2ws -DCMAKE_INSTALL_PREFIX=/home/mp4d/ros2ws/install/project_ros2_pkg
+[4.711s] -- The C compiler identification is GNU 9.4.0
+[7.805s] -- The CXX compiler identification is GNU 9.4.0
+[7.867s] -- Check for working C compiler: /usr/bin/cc
+[8.549s] -- Check for working C compiler: /usr/bin/cc -- works
+[8.562s] -- Detecting C compiler ABI info
+[9.187s] -- Detecting C compiler ABI info - done
+[9.297s] -- Detecting C compile features
+[9.301s] -- Detecting C compile features - done
+[9.326s] -- Check for working CXX compiler: /usr/bin/c++
+[9.992s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[10.003s] -- Detecting CXX compiler ABI info
+[10.673s] -- Detecting CXX compiler ABI info - done
+[10.777s] -- Detecting CXX compile features
+[10.780s] -- Detecting CXX compile features - done
+[10.823s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[10.978s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[10.980s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[12.665s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[13.042s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[13.102s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[13.702s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[13.869s] -- Found FastRTPS: /opt/ros/foxy/include  
+[14.392s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[14.944s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[14.963s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[14.978s] -- Looking for pthread.h
+[15.656s] -- Looking for pthread.h - found
+[15.657s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[16.252s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[16.254s] -- Looking for pthread_create in pthreads
+[16.686s] -- Looking for pthread_create in pthreads - not found
+[16.690s] -- Looking for pthread_create in pthread
+[17.271s] -- Looking for pthread_create in pthread - found
+[17.280s] -- Found Threads: TRUE  
+[18.750s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[19.900s] -- Found OpenCV: /usr (found version "4.2.0") 
+[19.909s] -- Found cv_bridge: 3.0.7 (/opt/ros/foxy/share/cv_bridge/cmake)
+[20.133s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[20.829s] -- Added test 'copyright' to check source files copyright and LICENSE
+[20.852s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[20.853s] -- Configured cppcheck include dirs: 
+[20.854s] -- Configured cppcheck exclude dirs and/or files: 
+[20.874s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[20.875s] -- Configured cpplint exclude dirs and/or files: 
+[20.889s] -- Added test 'lint_cmake' to check CMake code style
+[20.915s] -- Added test 'uncrustify' to check C / C++ code style
+[20.916s] -- Configured uncrustify additional arguments: 
+[20.923s] -- Added test 'xmllint' to check XML markup files
+[20.944s] -- Configuring done
+[21.091s] -- Generating done
+[21.168s] -- Build files have been written to: /home/mp4d/ros2ws/build/project_ros2_pkg
+[21.272s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/mp4d/ros2ws -DCMAKE_INSTALL_PREFIX=/home/mp4d/ros2ws/install/project_ros2_pkg
+[21.298s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[21.579s] [35m[1mScanning dependencies of target image_subscriber[0m
+[23.143s] [ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[77.191s] [100%] [32m[1mLinking CXX executable image_subscriber[0m
+[88.659s] [100%] Built target image_subscriber
+[88.822s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[88.945s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/mp4d/ros2ws/build/project_ros2_pkg
+[89.064s] -- Install configuration: ""
+[89.067s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber
+[89.082s] -- Set runtime path of "/home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber" to ""
+[89.089s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/package_run_dependencies/project_ros2_pkg
+[89.095s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/parent_prefix_path/project_ros2_pkg
+[89.123s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.sh
+[89.128s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.dsv
+[89.130s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.sh
+[89.132s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.dsv
+[89.135s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.bash
+[89.136s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.sh
+[89.138s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.zsh
+[89.140s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.dsv
+[89.142s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.dsv
+[89.146s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/packages/project_ros2_pkg
+[89.148s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig.cmake
+[89.149s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig-version.cmake
+[89.152s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.xml
+[89.171s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/mp4d/ros2ws/build/project_ros2_pkg

@@ -1,0 +1,38 @@
+[0.090s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[0.358s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.513s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.316s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[2.644s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.692s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[3.569s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.132s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[4.149s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.700s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[6.943s] -- Found cv_bridge: 3.0.7 (/opt/ros/foxy/share/cv_bridge/cmake)
+[7.211s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[7.946s] -- Added test 'copyright' to check source files copyright and LICENSE
+[8.119s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[8.123s] -- Configured cppcheck include dirs: /home/mp4d/ros2ws/include
+[8.124s] -- Configured cppcheck exclude dirs and/or files: 
+[8.259s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[8.261s] -- Configured cpplint exclude dirs and/or files: 
+[8.287s] -- Added test 'flake8' to check Python code syntax and style conventions
+[8.322s] -- Added test 'lint_cmake' to check CMake code style
+[8.342s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[8.474s] -- Added test 'uncrustify' to check C / C++ code style
+[8.475s] -- Configured uncrustify additional arguments: 
+[8.494s] -- Added test 'xmllint' to check XML markup files
+[8.515s] -- Configuring done
+[8.782s] -- Generating done
+[8.867s] -- Build files have been written to: /home/mp4d/ros2ws/build/project_ros2_pkg
+[9.036s] [35m[1mScanning dependencies of target image_viewer[0m
+[9.121s] [ 25%] [32mBuilding CXX object CMakeFiles/image_viewer.dir/src/image_viewer.cpp.o[0m
+[9.223s] [ 75%] Built target image_subscriber
+[11.544s] [01m[K/home/mp4d/ros2ws/src/image_viewer.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[11.545s]     1 | #include [01;31m[K<rclcpp/rclcpp.hpp>[m[K
+[11.546s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[11.546s] compilation terminated.
+[11.636s] make[2]: *** [CMakeFiles/image_viewer.dir/build.make:63: CMakeFiles/image_viewer.dir/src/image_viewer.cpp.o] Error 1
+[11.638s] make[1]: *** [CMakeFiles/Makefile2:80: CMakeFiles/image_viewer.dir/all] Error 2
+[11.640s] make: *** [Makefile:141: all] Error 2
+[11.665s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4

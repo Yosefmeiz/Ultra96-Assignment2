@@ -1,0 +1,89 @@
+[0.107s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[1.768s] [35m[1mScanning dependencies of target image_subscriber[0m
+[2.039s] [ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[5.927s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[5.928s]    25 | #define LENGTH 0x007fffff // Length in bytes
+[5.928s]       | 
+[5.929s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[5.929s]    24 | #define LENGTH 1800000
+[5.930s]       | 
+[20.642s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[20.643s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.644s]    51 |     }[01;35m[K;[m[K
+[20.644s]       |      [01;35m[K^[m[K
+[20.645s]       |      [31m[K-[m[K
+[20.646s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[20.647s]    68 |     }[01;35m[K;[m[K
+[20.648s]       |      [01;35m[K^[m[K
+[20.648s]       |      [31m[K-[m[K
+[20.795s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:150:4:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+[20.796s]   150 |   }
+[20.797s]       |    [01;31m[K^[m[K
+[20.798s]       |    [32m[K;[m[K
+[20.866s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In constructor ‘[01m[KImageSubscriber::ImageSubscriber()[m[K’:
+[20.867s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:39:4:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit_dma[m[K’ was not declared in this scope
+[20.868s]    39 |    [01;31m[Kinit_dma[m[K();
+[20.869s]       |    [01;31m[K^~~~~~~~[m[K
+[21.073s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[21.074s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:77:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[21.075s]    77 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[21.075s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[21.093s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:123:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[21.094s]   123 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[21.094s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[21.169s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:146:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Publisher<sensor_msgs::msg::Image_<std::allocator<void> > >::publish(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr&)[m[K’
+[21.170s]   146 |    pub_img->publish(out_msg[01;31m[K)[m[K;
+[21.170s]       |                            [01;31m[K^[m[K
+[21.171s] In file included from [01m[K/opt/ros/foxy/include/rclcpp/topic_statistics/subscription_topic_statistics.hpp:31[m[K,
+[21.172s]                  from [01m[K/opt/ros/foxy/include/rclcpp/subscription.hpp:50[m[K,
+[21.172s]                  from [01m[K/opt/ros/foxy/include/rclcpp/any_executable.hpp:25[m[K,
+[21.173s]                  from [01m[K/opt/ros/foxy/include/rclcpp/memory_strategy.hpp:24[m[K,
+[21.173s]                  from [01m[K/opt/ros/foxy/include/rclcpp/memory_strategies.hpp:18[m[K,
+[21.174s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executor_options.hpp:20[m[K,
+[21.174s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executor.hpp:33[m[K,
+[21.175s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executors/multi_threaded_executor.hpp:26[m[K,
+[21.175s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executors.hpp:21[m[K,
+[21.176s]                  from [01m[K/opt/ros/foxy/include/rclcpp/rclcpp.hpp:146[m[K,
+[21.177s]                  from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:1[m[K:
+[21.177s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:185:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::Publisher<MessageT, AllocatorT>::publish(std::unique_ptr<MessageT, typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Alloc>::rebind_traits<MessageT>::allocator_type>::rebind_alloc<MessageT>, typename std::allocator<void>::rebind<_Tp1>::other>::value, std::default_delete<_Tp>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Alloc>::rebind_traits<MessageT>::allocator_type> >::type>) [with MessageT = sensor_msgs::msg::Image_<std::allocator<void> >; AllocatorT = std::allocator<void>; typename std::conditional<std::is_same<typename std::allocator_traits<typename std::allocator_traits<_Alloc>::rebind_traits<MessageT>::allocator_type>::rebind_alloc<MessageT>, typename std::allocator<void>::rebind<_Tp1>::other>::value, std::default_delete<_Tp>, rclcpp::allocator::AllocatorDeleter<typename std::allocator_traits<_Alloc>::rebind_traits<MessageT>::allocator_type> >::type = std::default_delete<sensor_msgs::msg::Image_<std::allocator<void> > >][m[K’
+[21.178s]   185 |   [01;36m[Kpublish[m[K(std::unique_ptr<MessageT, MessageDeleter> msg)
+[21.178s]       |   [01;36m[K^~~~~~~[m[K
+[21.179s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:185:53:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >[m[K’} to ‘[01m[Kstd::unique_ptr<sensor_msgs::msg::Image_<std::allocator<void> >, std::default_delete<sensor_msgs::msg::Image_<std::allocator<void> > > >[m[K’
+[21.180s]   185 |   publish([01;36m[Kstd::unique_ptr<MessageT, MessageDeleter> msg[m[K)
+[21.180s]       |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[21.181s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:209:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::Publisher<MessageT, AllocatorT>::publish(const MessageT&) [with MessageT = sensor_msgs::msg::Image_<std::allocator<void> >; AllocatorT = std::allocator<void>][m[K’
+[21.181s]   209 |   [01;36m[Kpublish[m[K(const MessageT & msg)
+[21.182s]       |   [01;36m[K^~~~~~~[m[K
+[21.182s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:209:28:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >[m[K’} to ‘[01m[Kconst sensor_msgs::msg::Image_<std::allocator<void> >&[m[K’
+[21.183s]   209 |   publish([01;36m[Kconst MessageT & msg[m[K)
+[21.183s]       |           [01;36m[K~~~~~~~~~~~~~~~~~^~~[m[K
+[21.184s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:226:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::Publisher<MessageT, AllocatorT>::publish(const rcl_serialized_message_t&) [with MessageT = sensor_msgs::msg::Image_<std::allocator<void> >; AllocatorT = std::allocator<void>; rcl_serialized_message_t = rcutils_uint8_array_t][m[K’
+[21.184s]   226 |   [01;36m[Kpublish[m[K(const rcl_serialized_message_t & serialized_msg)
+[21.185s]       |   [01;36m[K^~~~~~~[m[K
+[21.185s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:226:44:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >[m[K’} to ‘[01m[Kconst rcl_serialized_message_t&[m[K’ {aka ‘[01m[Kconst rcutils_uint8_array_t&[m[K’}
+[21.186s]   226 |   publish([01;36m[Kconst rcl_serialized_message_t & serialized_msg[m[K)
+[21.187s]       |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[21.187s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:232:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::Publisher<MessageT, AllocatorT>::publish(const rclcpp::SerializedMessage&) [with MessageT = sensor_msgs::msg::Image_<std::allocator<void> >; AllocatorT = std::allocator<void>][m[K’
+[21.188s]   232 |   [01;36m[Kpublish[m[K(const SerializedMessage & serialized_msg)
+[21.189s]       |   [01;36m[K^~~~~~~[m[K
+[21.190s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:232:37:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >[m[K’} to ‘[01m[Kconst rclcpp::SerializedMessage&[m[K’
+[21.191s]   232 |   publish([01;36m[Kconst SerializedMessage & serialized_msg[m[K)
+[21.191s]       |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[21.192s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:246:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rclcpp::Publisher<MessageT, AllocatorT>::publish(rclcpp::LoanedMessage<MessageT, AllocatorT>&&) [with MessageT = sensor_msgs::msg::Image_<std::allocator<void> >; AllocatorT = std::allocator<void>][m[K’
+[21.192s]   246 |   [01;36m[Kpublish[m[K(rclcpp::LoanedMessage<MessageT, AllocatorT> && loaned_msg)
+[21.193s]       |   [01;36m[K^~~~~~~[m[K
+[21.193s] [01m[K/opt/ros/foxy/include/rclcpp/publisher.hpp:246:58:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<sensor_msgs::msg::Image_<std::allocator<void> > >[m[K’} to ‘[01m[Krclcpp::LoanedMessage<sensor_msgs::msg::Image_<std::allocator<void> >, std::allocator<void> >&&[m[K’
+[21.194s]   246 |   publish([01;36m[Krclcpp::LoanedMessage<MessageT, AllocatorT> && loaned_msg[m[K)
+[21.194s]       |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[21.211s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In function ‘[01m[Kint init_dma()[m[K’:
+[21.212s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:152:4:[m[K [01;31m[Kerror: [m[K‘[01m[Ku_buff[m[K’ was not declared in this scope
+[21.212s]   152 |    [01;31m[Ku_buff[m[K = (uint32_t *)malloc(LENGTH);
+[21.213s]       |    [01;31m[K^~~~~~[m[K
+[21.214s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K At global scope:
+[21.214s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:163:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+[21.215s]   163 | [01;31m[K}[m[K;
+[21.215s]       | [01;31m[K^[m[K
+[35.396s] make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+[35.456s] make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2
+[35.457s] make: *** [Makefile:141: all] Error 2
+[37.112s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4

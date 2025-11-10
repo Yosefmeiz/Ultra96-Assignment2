@@ -1,0 +1,6 @@
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:27:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+   27 | #define LENGTH 0x007fffff // Length in bytes
+      | 
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:26:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+   26 | #define LENGTH 1800000
+      | 

@@ -1,0 +1,363 @@
+[0.000000] (-) TimerEvent: {}
+[0.002091] (project_ros2_pkg) JobQueued: {'identifier': 'project_ros2_pkg', 'dependencies': OrderedDict()}
+[0.004107] (project_ros2_pkg) JobStarted: {'identifier': 'project_ros2_pkg'}
+[0.057519] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'cmake'}
+[0.062536] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'build'}
+[0.068385] (project_ros2_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mp4d/ros2ws/build/project_ros2_pkg', '--', '-j4', '-l4'], 'cwd': '/home/mp4d/ros2ws/build/project_ros2_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mp4d'), ('SSH_CLIENT', '10.42.0.1 43170 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/mp4d'), ('OLDPWD', '/home/mp4d'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('XILINX_XRT', '/usr'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'mp4d'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/opt/gradle/gradle-6.3/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/mp4d/ros2ws/build/project_ros2_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 43170 10.42.0.41 22'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.098268] (-) TimerEvent: {}
+[0.201189] (-) TimerEvent: {}
+[0.303083] (-) TimerEvent: {}
+[0.364224] (project_ros2_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target image_subscriber\x1b[0m\n'}
+[0.403433] (-) TimerEvent: {}
+[0.505236] (-) TimerEvent: {}
+[0.607054] (-) TimerEvent: {}
+[0.619016] (project_ros2_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o\x1b[0m\n'}
+[0.707512] (-) TimerEvent: {}
+[0.809373] (-) TimerEvent: {}
+[0.911459] (-) TimerEvent: {}
+[1.013654] (-) TimerEvent: {}
+[1.116007] (-) TimerEvent: {}
+[1.217913] (-) TimerEvent: {}
+[1.319819] (-) TimerEvent: {}
+[1.421753] (-) TimerEvent: {}
+[1.523892] (-) TimerEvent: {}
+[1.626065] (-) TimerEvent: {}
+[1.727906] (-) TimerEvent: {}
+[1.829886] (-) TimerEvent: {}
+[1.837630] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K"LENGTH" redefined\n'}
+[1.839248] (project_ros2_pkg) StderrLine: {'line': b'   25 | #define LENGTH 0x007fffff // Length in bytes\n'}
+[1.839974] (project_ros2_pkg) StderrLine: {'line': b'      | \n'}
+[1.840536] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthis is the location of the previous definition\n'}
+[1.841076] (project_ros2_pkg) StderrLine: {'line': b'   24 | #define LENGTH 1800000\n'}
+[1.841589] (project_ros2_pkg) StderrLine: {'line': b'      | \n'}
+[1.930259] (-) TimerEvent: {}
+[2.032372] (-) TimerEvent: {}
+[2.134376] (-) TimerEvent: {}
+[2.236421] (-) TimerEvent: {}
+[2.338374] (-) TimerEvent: {}
+[2.440275] (-) TimerEvent: {}
+[2.542101] (-) TimerEvent: {}
+[2.643976] (-) TimerEvent: {}
+[2.745847] (-) TimerEvent: {}
+[2.847792] (-) TimerEvent: {}
+[2.949809] (-) TimerEvent: {}
+[3.051728] (-) TimerEvent: {}
+[3.153685] (-) TimerEvent: {}
+[3.255557] (-) TimerEvent: {}
+[3.357454] (-) TimerEvent: {}
+[3.459276] (-) TimerEvent: {}
+[3.561233] (-) TimerEvent: {}
+[3.663107] (-) TimerEvent: {}
+[3.765011] (-) TimerEvent: {}
+[3.866866] (-) TimerEvent: {}
+[3.968783] (-) TimerEvent: {}
+[4.070576] (-) TimerEvent: {}
+[4.172448] (-) TimerEvent: {}
+[4.274333] (-) TimerEvent: {}
+[4.376197] (-) TimerEvent: {}
+[4.478044] (-) TimerEvent: {}
+[4.579987] (-) TimerEvent: {}
+[4.681792] (-) TimerEvent: {}
+[4.783595] (-) TimerEvent: {}
+[4.885533] (-) TimerEvent: {}
+[4.987404] (-) TimerEvent: {}
+[5.089362] (-) TimerEvent: {}
+[5.191260] (-) TimerEvent: {}
+[5.293168] (-) TimerEvent: {}
+[5.395178] (-) TimerEvent: {}
+[5.497217] (-) TimerEvent: {}
+[5.599279] (-) TimerEvent: {}
+[5.701202] (-) TimerEvent: {}
+[5.803101] (-) TimerEvent: {}
+[5.905009] (-) TimerEvent: {}
+[6.006834] (-) TimerEvent: {}
+[6.108775] (-) TimerEvent: {}
+[6.210592] (-) TimerEvent: {}
+[6.312496] (-) TimerEvent: {}
+[6.415700] (-) TimerEvent: {}
+[6.517601] (-) TimerEvent: {}
+[6.619450] (-) TimerEvent: {}
+[6.721332] (-) TimerEvent: {}
+[6.823207] (-) TimerEvent: {}
+[6.925078] (-) TimerEvent: {}
+[7.026850] (-) TimerEvent: {}
+[7.128780] (-) TimerEvent: {}
+[7.230711] (-) TimerEvent: {}
+[7.332651] (-) TimerEvent: {}
+[7.434557] (-) TimerEvent: {}
+[7.536472] (-) TimerEvent: {}
+[7.638490] (-) TimerEvent: {}
+[7.742102] (-) TimerEvent: {}
+[7.845332] (-) TimerEvent: {}
+[7.947184] (-) TimerEvent: {}
+[8.050547] (-) TimerEvent: {}
+[8.153748] (-) TimerEvent: {}
+[8.256910] (-) TimerEvent: {}
+[8.360167] (-) TimerEvent: {}
+[8.463324] (-) TimerEvent: {}
+[8.565294] (-) TimerEvent: {}
+[8.667250] (-) TimerEvent: {}
+[8.769258] (-) TimerEvent: {}
+[8.871096] (-) TimerEvent: {}
+[8.972976] (-) TimerEvent: {}
+[9.074814] (-) TimerEvent: {}
+[9.177340] (-) TimerEvent: {}
+[9.279855] (-) TimerEvent: {}
+[9.381643] (-) TimerEvent: {}
+[9.484846] (-) TimerEvent: {}
+[9.587795] (-) TimerEvent: {}
+[9.689700] (-) TimerEvent: {}
+[9.791605] (-) TimerEvent: {}
+[9.893764] (-) TimerEvent: {}
+[9.995686] (-) TimerEvent: {}
+[10.097730] (-) TimerEvent: {}
+[10.199924] (-) TimerEvent: {}
+[10.301977] (-) TimerEvent: {}
+[10.404144] (-) TimerEvent: {}
+[10.506288] (-) TimerEvent: {}
+[10.608382] (-) TimerEvent: {}
+[10.710443] (-) TimerEvent: {}
+[10.812536] (-) TimerEvent: {}
+[10.914588] (-) TimerEvent: {}
+[11.016770] (-) TimerEvent: {}
+[11.118824] (-) TimerEvent: {}
+[11.221088] (-) TimerEvent: {}
+[11.324135] (-) TimerEvent: {}
+[11.426844] (-) TimerEvent: {}
+[11.529303] (-) TimerEvent: {}
+[11.632022] (-) TimerEvent: {}
+[11.734387] (-) TimerEvent: {}
+[11.836230] (-) TimerEvent: {}
+[11.938015] (-) TimerEvent: {}
+[12.039863] (-) TimerEvent: {}
+[12.141670] (-) TimerEvent: {}
+[12.243514] (-) TimerEvent: {}
+[12.345382] (-) TimerEvent: {}
+[12.447184] (-) TimerEvent: {}
+[12.548982] (-) TimerEvent: {}
+[12.650949] (-) TimerEvent: {}
+[12.752743] (-) TimerEvent: {}
+[12.854656] (-) TimerEvent: {}
+[12.956617] (-) TimerEvent: {}
+[13.058631] (-) TimerEvent: {}
+[13.160627] (-) TimerEvent: {}
+[13.262624] (-) TimerEvent: {}
+[13.364664] (-) TimerEvent: {}
+[13.466713] (-) TimerEvent: {}
+[13.568824] (-) TimerEvent: {}
+[13.670678] (-) TimerEvent: {}
+[13.772728] (-) TimerEvent: {}
+[13.875033] (-) TimerEvent: {}
+[13.977126] (-) TimerEvent: {}
+[14.078941] (-) TimerEvent: {}
+[14.180782] (-) TimerEvent: {}
+[14.282616] (-) TimerEvent: {}
+[14.384473] (-) TimerEvent: {}
+[14.487580] (-) TimerEvent: {}
+[14.589476] (-) TimerEvent: {}
+[14.691250] (-) TimerEvent: {}
+[14.793207] (-) TimerEvent: {}
+[14.895067] (-) TimerEvent: {}
+[14.997039] (-) TimerEvent: {}
+[15.098751] (-) TimerEvent: {}
+[15.200490] (-) TimerEvent: {}
+[15.302526] (-) TimerEvent: {}
+[15.404237] (-) TimerEvent: {}
+[15.506039] (-) TimerEvent: {}
+[15.607858] (-) TimerEvent: {}
+[15.709574] (-) TimerEvent: {}
+[15.811301] (-) TimerEvent: {}
+[15.913100] (-) TimerEvent: {}
+[16.014804] (-) TimerEvent: {}
+[16.116563] (-) TimerEvent: {}
+[16.218291] (-) TimerEvent: {}
+[16.320075] (-) TimerEvent: {}
+[16.421872] (-) TimerEvent: {}
+[16.523647] (-) TimerEvent: {}
+[16.625480] (-) TimerEvent: {}
+[16.727303] (-) TimerEvent: {}
+[16.829282] (-) TimerEvent: {}
+[16.931148] (-) TimerEvent: {}
+[17.033035] (-) TimerEvent: {}
+[17.134919] (-) TimerEvent: {}
+[17.236855] (-) TimerEvent: {}
+[17.338732] (-) TimerEvent: {}
+[17.440442] (-) TimerEvent: {}
+[17.542454] (-) TimerEvent: {}
+[17.644483] (-) TimerEvent: {}
+[17.746529] (-) TimerEvent: {}
+[17.848594] (-) TimerEvent: {}
+[17.950532] (-) TimerEvent: {}
+[18.052407] (-) TimerEvent: {}
+[18.212658] (-) TimerEvent: {}
+[18.272357] (project_ros2_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21\x1b[m\x1b[K:\n'}
+[18.304220] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[18.307579] (project_ros2_pkg) StderrLine: {'line': b'   51 |     }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[18.310343] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[18.312063] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[31m\x1b[K-\x1b[m\x1b[K\n'}
+[18.312772] (-) TimerEvent: {}
+[18.317313] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[18.318733] (project_ros2_pkg) StderrLine: {'line': b'   68 |     }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[18.319461] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[18.320084] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[31m\x1b[K-\x1b[m\x1b[K\n'}
+[18.413300] (-) TimerEvent: {}
+[18.516554] (-) TimerEvent: {}
+[18.555183] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[18.562215] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:77:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[18.563322] (project_ros2_pkg) StderrLine: {'line': b'   77 |             for (int i = 0; \x1b[01;35m\x1b[Ki < sizeof(uint32_t)\x1b[m\x1b[K; i++)\n'}
+[18.564135] (project_ros2_pkg) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.578532] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:123:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[18.580149] (project_ros2_pkg) StderrLine: {'line': b'  123 |             for (int i = 0; \x1b[01;35m\x1b[Ki < sizeof(uint32_t)\x1b[m\x1b[K; i++)\n'}
+[18.581009] (project_ros2_pkg) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.616910] (-) TimerEvent: {}
+[18.643953] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:144:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kout_msg\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[18.645390] (project_ros2_pkg) StderrLine: {'line': b'  144 |    pub_img->publish(\x1b[01;31m\x1b[Kout_msg\x1b[m\x1b[K);\n'}
+[18.646108] (project_ros2_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[18.717348] (-) TimerEvent: {}
+[18.819951] (-) TimerEvent: {}
+[18.922005] (-) TimerEvent: {}
+[19.025297] (-) TimerEvent: {}
+[19.127131] (-) TimerEvent: {}
+[19.229103] (-) TimerEvent: {}
+[19.330989] (-) TimerEvent: {}
+[19.432921] (-) TimerEvent: {}
+[19.534825] (-) TimerEvent: {}
+[19.636737] (-) TimerEvent: {}
+[19.738557] (-) TimerEvent: {}
+[19.840439] (-) TimerEvent: {}
+[19.942402] (-) TimerEvent: {}
+[20.044312] (-) TimerEvent: {}
+[20.146163] (-) TimerEvent: {}
+[20.248040] (-) TimerEvent: {}
+[20.349903] (-) TimerEvent: {}
+[20.451878] (-) TimerEvent: {}
+[20.553768] (-) TimerEvent: {}
+[20.655636] (-) TimerEvent: {}
+[20.757615] (-) TimerEvent: {}
+[20.859524] (-) TimerEvent: {}
+[20.961466] (-) TimerEvent: {}
+[21.063302] (-) TimerEvent: {}
+[21.165234] (-) TimerEvent: {}
+[21.267046] (-) TimerEvent: {}
+[21.368990] (-) TimerEvent: {}
+[21.470840] (-) TimerEvent: {}
+[21.572747] (-) TimerEvent: {}
+[21.674599] (-) TimerEvent: {}
+[21.776528] (-) TimerEvent: {}
+[21.878395] (-) TimerEvent: {}
+[21.980224] (-) TimerEvent: {}
+[22.082083] (-) TimerEvent: {}
+[22.183935] (-) TimerEvent: {}
+[22.285787] (-) TimerEvent: {}
+[22.387622] (-) TimerEvent: {}
+[22.489560] (-) TimerEvent: {}
+[22.591433] (-) TimerEvent: {}
+[22.693310] (-) TimerEvent: {}
+[22.795168] (-) TimerEvent: {}
+[22.897084] (-) TimerEvent: {}
+[22.998893] (-) TimerEvent: {}
+[23.100801] (-) TimerEvent: {}
+[23.202633] (-) TimerEvent: {}
+[23.304579] (-) TimerEvent: {}
+[23.406422] (-) TimerEvent: {}
+[23.508235] (-) TimerEvent: {}
+[23.610080] (-) TimerEvent: {}
+[23.712017] (-) TimerEvent: {}
+[23.813860] (-) TimerEvent: {}
+[23.915698] (-) TimerEvent: {}
+[24.017532] (-) TimerEvent: {}
+[24.119350] (-) TimerEvent: {}
+[24.221241] (-) TimerEvent: {}
+[24.323126] (-) TimerEvent: {}
+[24.424992] (-) TimerEvent: {}
+[24.526853] (-) TimerEvent: {}
+[24.628802] (-) TimerEvent: {}
+[24.730673] (-) TimerEvent: {}
+[24.832586] (-) TimerEvent: {}
+[24.934360] (-) TimerEvent: {}
+[25.036956] (-) TimerEvent: {}
+[25.138780] (-) TimerEvent: {}
+[25.240671] (-) TimerEvent: {}
+[25.342478] (-) TimerEvent: {}
+[25.444374] (-) TimerEvent: {}
+[25.558395] (-) TimerEvent: {}
+[25.660288] (-) TimerEvent: {}
+[25.762185] (-) TimerEvent: {}
+[25.864099] (-) TimerEvent: {}
+[25.966066] (-) TimerEvent: {}
+[26.068019] (-) TimerEvent: {}
+[26.169864] (-) TimerEvent: {}
+[26.271706] (-) TimerEvent: {}
+[26.373681] (-) TimerEvent: {}
+[26.475549] (-) TimerEvent: {}
+[26.577487] (-) TimerEvent: {}
+[26.679400] (-) TimerEvent: {}
+[26.781339] (-) TimerEvent: {}
+[26.883165] (-) TimerEvent: {}
+[26.985071] (-) TimerEvent: {}
+[27.086976] (-) TimerEvent: {}
+[27.188947] (-) TimerEvent: {}
+[27.290835] (-) TimerEvent: {}
+[27.392758] (-) TimerEvent: {}
+[27.494678] (-) TimerEvent: {}
+[27.596659] (-) TimerEvent: {}
+[27.698357] (-) TimerEvent: {}
+[27.800155] (-) TimerEvent: {}
+[27.901927] (-) TimerEvent: {}
+[28.003670] (-) TimerEvent: {}
+[28.105458] (-) TimerEvent: {}
+[28.207235] (-) TimerEvent: {}
+[28.309058] (-) TimerEvent: {}
+[28.410827] (-) TimerEvent: {}
+[28.512534] (-) TimerEvent: {}
+[28.614190] (-) TimerEvent: {}
+[28.715885] (-) TimerEvent: {}
+[28.817595] (-) TimerEvent: {}
+[28.919446] (-) TimerEvent: {}
+[29.021659] (-) TimerEvent: {}
+[29.123588] (-) TimerEvent: {}
+[29.225514] (-) TimerEvent: {}
+[29.327476] (-) TimerEvent: {}
+[29.429424] (-) TimerEvent: {}
+[29.531334] (-) TimerEvent: {}
+[29.633348] (-) TimerEvent: {}
+[29.735414] (-) TimerEvent: {}
+[29.837366] (-) TimerEvent: {}
+[29.938933] (-) TimerEvent: {}
+[30.040542] (-) TimerEvent: {}
+[30.159617] (-) TimerEvent: {}
+[30.341400] (-) TimerEvent: {}
+[30.443207] (-) TimerEvent: {}
+[30.545540] (-) TimerEvent: {}
+[30.647469] (-) TimerEvent: {}
+[30.745973] (project_ros2_pkg) StderrLine: {'line': b'make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1\n'}
+[30.747700] (-) TimerEvent: {}
+[30.751353] (project_ros2_pkg) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2\n'}
+[30.753090] (project_ros2_pkg) StderrLine: {'line': b'make: *** [Makefile:141: all] Error 2\n'}
+[30.848178] (-) TimerEvent: {}
+[30.949823] (-) TimerEvent: {}
+[31.051511] (-) TimerEvent: {}
+[31.154447] (-) TimerEvent: {}
+[31.256784] (-) TimerEvent: {}
+[31.359096] (-) TimerEvent: {}
+[31.461385] (-) TimerEvent: {}
+[31.563593] (-) TimerEvent: {}
+[31.665843] (-) TimerEvent: {}
+[31.768064] (-) TimerEvent: {}
+[31.869767] (-) TimerEvent: {}
+[31.971488] (-) TimerEvent: {}
+[32.073414] (-) TimerEvent: {}
+[32.175122] (-) TimerEvent: {}
+[32.276900] (-) TimerEvent: {}
+[32.378607] (-) TimerEvent: {}
+[32.480348] (-) TimerEvent: {}
+[32.582080] (-) TimerEvent: {}
+[32.686344] (-) TimerEvent: {}
+[32.702285] (project_ros2_pkg) CommandEnded: {'returncode': 2}
+[32.786604] (-) TimerEvent: {}
+[32.888216] (-) TimerEvent: {}
+[32.990390] (-) TimerEvent: {}
+[33.091951] (-) TimerEvent: {}
+[33.194963] (-) TimerEvent: {}
+[33.266599] (project_ros2_pkg) JobEnded: {'identifier': 'project_ros2_pkg', 'rc': 2}
+[33.273833] (-) EventReactorShutdown: {}

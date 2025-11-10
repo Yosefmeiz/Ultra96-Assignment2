@@ -1,0 +1,30 @@
+[35m[1mScanning dependencies of target image_subscriber[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+   25 | #define LENGTH 0x007fffff // Length in bytes
+      | 
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+   24 | #define LENGTH 1800000
+      | 
+In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+   51 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+   68 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:77:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+   77 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:123:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  123 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:144:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kout_msg[m[K’ was not declared in this scope
+  144 |    pub_img->publish([01;31m[Kout_msg[m[K);
+      |                     [01;31m[K^~~~~~~[m[K
+make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

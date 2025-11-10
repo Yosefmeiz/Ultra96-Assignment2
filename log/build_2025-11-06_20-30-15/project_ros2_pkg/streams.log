@@ -1,0 +1,50 @@
+[0.181s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[2.085s] [35m[1mScanning dependencies of target image_subscriber[0m
+[2.267s] [ 50%] Built target image_viewer
+[2.357s] [ 75%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[8.500s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:26:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[8.503s]    26 | #define LENGTH 0x007fffff // Length in bytes
+[8.504s]       | 
+[8.504s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[8.505s]    25 | #define LENGTH 1800000
+[8.505s]       | 
+[32.288s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:22[m[K:
+[32.469s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[32.470s]    51 |     }[01;35m[K;[m[K
+[32.470s]       |      [01;35m[K^[m[K
+[32.471s]       |      [31m[K-[m[K
+[32.472s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[32.472s]    68 |     }[01;35m[K;[m[K
+[32.473s]       |      [01;35m[K^[m[K
+[32.473s]       |      [31m[K-[m[K
+[32.878s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[32.882s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:80:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[32.883s]    80 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[32.883s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[32.925s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:126:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[32.926s]   126 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[32.927s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[143.557s] [100%] [32m[1mLinking CXX executable image_subscriber[0m
+[158.095s] [100%] Built target image_subscriber
+[158.347s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[158.636s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/mp4d/ros2ws/build/project_ros2_pkg
+[158.757s] -- Install configuration: ""
+[158.769s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber
+[158.786s] -- Set runtime path of "/home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber" to ""
+[158.794s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_viewer
+[158.805s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/package_run_dependencies/project_ros2_pkg
+[158.807s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/parent_prefix_path/project_ros2_pkg
+[158.837s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.sh
+[158.839s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.dsv
+[158.840s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.sh
+[158.841s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.dsv
+[158.842s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.bash
+[158.842s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.sh
+[158.843s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.zsh
+[158.843s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.dsv
+[158.844s] -- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.dsv
+[158.846s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/packages/project_ros2_pkg
+[158.849s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig.cmake
+[158.850s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig-version.cmake
+[158.850s] -- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.xml
+[158.869s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/mp4d/ros2ws/build/project_ros2_pkg

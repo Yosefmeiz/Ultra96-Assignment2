@@ -1,0 +1,10 @@
+[0.124s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[1.105s] [35m[1mScanning dependencies of target image_subscriber[0m
+[1.264s] [ 50%] Built target image_viewer
+[1.429s] [ 75%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[5.932s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:26:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[5.933s]    26 | #define LENGTH 0x007fffff // Length in bytes
+[5.934s]       | 
+[5.935s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[5.936s]    25 | #define LENGTH 1800000
+[5.936s]       | 

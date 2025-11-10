@@ -1,0 +1,26 @@
+[0.133s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[1.626s] [35m[1mScanning dependencies of target image_subscriber[0m
+[1.782s] [ 50%] Built target image_viewer
+[1.886s] [ 75%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[5.985s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:26:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[5.985s]    26 | #define LENGTH 0x007fffff // Length in bytes
+[5.986s]       | 
+[5.987s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[5.987s]    25 | #define LENGTH 1800000
+[5.988s]       | 
+[27.095s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:22[m[K:
+[27.099s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[27.100s]    51 |     }[01;35m[K;[m[K
+[27.100s]       |      [01;35m[K^[m[K
+[27.101s]       |      [31m[K-[m[K
+[27.102s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[27.102s]    68 |     }[01;35m[K;[m[K
+[27.103s]       |      [01;35m[K^[m[K
+[27.103s]       |      [31m[K-[m[K
+[27.501s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[27.501s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:80:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[27.502s]    80 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[27.503s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[27.522s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:126:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[27.523s]   126 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[27.524s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K

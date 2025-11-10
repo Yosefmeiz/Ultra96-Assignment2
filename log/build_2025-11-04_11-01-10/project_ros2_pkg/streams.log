@@ -1,0 +1,121 @@
+[0.083s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[0.385s] [35m[1mScanning dependencies of target image_subscriber[0m
+[0.595s] [ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[1.880s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[1.881s]    25 | #define LENGTH 0x007fffff // Length in bytes
+[1.881s]       | 
+[1.882s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[1.882s]    24 | #define LENGTH 1800000
+[1.883s]       | 
+[17.895s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[17.896s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[17.897s]    51 |     }[01;35m[K;[m[K
+[17.898s]       |      [01;35m[K^[m[K
+[17.898s]       |      [31m[K-[m[K
+[17.899s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[17.899s]    68 |     }[01;35m[K;[m[K
+[17.900s]       |      [01;35m[K^[m[K
+[17.900s]       |      [31m[K-[m[K
+[18.320s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[18.320s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:67:4:[m[K [01;31m[Kerror: [m[K‘[01m[KCPP_INFO[m[K’ was not declared in this scope; did you mean ‘[01m[KRCLCPP_INFO[m[K’?
+[18.321s]    67 |    [01;31m[KCPP_INFO[m[K(this->get_logger(), std::to_string(img.at<cv::Vec3b>(0,0)[2]));
+[18.322s]       |    [01;31m[K^~~~~~~~[m[K
+[18.323s]       |    [32m[KRCLCPP_INFO[m[K
+[18.324s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:76:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[18.325s]    76 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[18.325s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[18.344s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:122:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[18.345s]   122 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[18.346s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[18.355s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:127:3:[m[K [01;31m[Kerror: [m[K‘[01m[KMat[m[K’ was not declared in this scope; did you mean ‘[01m[Kcv::Mat[m[K’?
+[18.356s]   127 |   [01;31m[KMat[m[K invimg(img.rows, img.cols, CV_8UC3);
+[18.356s]       |   [01;31m[K^~~[m[K
+[18.357s]       |   [32m[Kcv::Mat[m[K
+[18.357s] In file included from [01m[K/usr/include/opencv4/opencv2/core.hpp:59[m[K,
+[18.358s]                  from [01m[K/usr/include/opencv4/opencv2/core/core.hpp:48[m[K,
+[18.359s]                  from [01m[K/opt/ros/foxy/include/cv_bridge/cv_bridge.h:43[m[K,
+[18.359s]                  from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:4[m[K:
+[18.360s] [01m[K/usr/include/opencv4/opencv2/core/mat.hpp:791:18:[m[K [01;36m[Knote: [m[K‘[01m[Kcv::Mat[m[K’ declared here
+[18.360s]   791 | class CV_EXPORTS [01;36m[KMat[m[K
+[18.361s]       |                  [01;36m[K^~~[m[K
+[18.407s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:131:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kinvimg[m[K’ was not declared in this scope
+[18.408s]   131 |                       [01;31m[Kinvimg[m[K.at<cv::Vec3b>(i,j)[0]=(u_buff[i*img.rows+j] >> 16) & 0xff;
+[18.409s]       |                       [01;31m[K^~~~~~[m[K
+[18.409s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:131:42:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[18.410s]   131 |                       invimg.at<cv::Vec3b[01;31m[K>[m[K(i,j)[0]=(u_buff[i*img.rows+j] >> 16) & 0xff;
+[18.411s]       |                                          [01;31m[K^[m[K
+[18.411s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:131:44:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K-Wunused-value[m[K]
+[18.412s]   131 |                       invimg.at<cv::Vec3b>([01;35m[Ki[m[K,j)[0]=(u_buff[i*img.rows+j] >> 16) & 0xff;
+[18.413s]       |                                            [01;35m[K^[m[K
+[18.413s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:131:50:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+[18.414s]   131 |                       invimg.at<cv::Vec3b>(i,j)[0[01;31m[K][m[K=(u_buff[i*img.rows+j] >> 16) & 0xff;
+[18.414s]       |                                                  [01;31m[K^[m[K
+[18.415s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:132:42:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[18.415s]   132 |                       invimg.at<cv::Vec3b[01;31m[K>[m[K(i,j)[1]=(u_buff[i*img.rows+j] >> 8) & 0xff;
+[18.416s]       |                                          [01;31m[K^[m[K
+[18.416s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:132:44:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K-Wunused-value[m[K]
+[18.417s]   132 |                       invimg.at<cv::Vec3b>([01;35m[Ki[m[K,j)[1]=(u_buff[i*img.rows+j] >> 8) & 0xff;
+[18.417s]       |                                            [01;35m[K^[m[K
+[18.418s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:132:50:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+[18.418s]   132 |                       invimg.at<cv::Vec3b>(i,j)[1[01;31m[K][m[K=(u_buff[i*img.rows+j] >> 8) & 0xff;
+[18.419s]       |                                                  [01;31m[K^[m[K
+[18.420s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:133:42:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[18.420s]   133 |                       invimg.at<cv::Vec3b[01;31m[K>[m[K(i,j)[2]=u_buff[i*img.rows+j] & 0xff;
+[18.421s]       |                                          [01;31m[K^[m[K
+[18.421s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:133:44:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K-Wunused-value[m[K]
+[18.422s]   133 |                       invimg.at<cv::Vec3b>([01;35m[Ki[m[K,j)[2]=u_buff[i*img.rows+j] & 0xff;
+[18.422s]       |                                            [01;35m[K^[m[K
+[18.423s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:133:50:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+[18.423s]   133 |                       invimg.at<cv::Vec3b>(i,j)[2[01;31m[K][m[K=u_buff[i*img.rows+j] & 0xff;
+[18.424s]       |                                                  [01;31m[K^[m[K
+[18.465s] In file included from [01m[K/opt/ros/foxy/include/rclcpp/client.hpp:40[m[K,
+[18.466s]                  from [01m[K/opt/ros/foxy/include/rclcpp/callback_group.hpp:23[m[K,
+[18.467s]                  from [01m[K/opt/ros/foxy/include/rclcpp/any_executable.hpp:20[m[K,
+[18.467s]                  from [01m[K/opt/ros/foxy/include/rclcpp/memory_strategy.hpp:24[m[K,
+[18.468s]                  from [01m[K/opt/ros/foxy/include/rclcpp/memory_strategies.hpp:18[m[K,
+[18.468s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executor_options.hpp:20[m[K,
+[18.469s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executor.hpp:33[m[K,
+[18.470s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executors/multi_threaded_executor.hpp:26[m[K,
+[18.470s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executors.hpp:21[m[K,
+[18.471s]                  from [01m[K/opt/ros/foxy/include/rclcpp/rclcpp.hpp:146[m[K,
+[18.471s]                  from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:1[m[K:
+[18.472s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:139:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kinvimg[m[K’ was not declared in this scope
+[18.472s]   139 |    RCLCPP_INFO(this->get_logger(), std::to_string([01;31m[Kinvimg[m[K.at<cv::Vec3b>(0,0)[0]));
+[18.473s]       |                                                   [01;31m[K^~~~~~[m[K
+[18.473s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:139:70:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[18.474s]   139 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b[01;31m[K>[m[K(0,0)[0]));
+[18.474s]       |                                                                      [01;31m[K^[m[K
+[18.475s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:139:72:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K-Wunused-value[m[K]
+[18.475s]   139 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b>([01;35m[K0[m[K,0)[0]));
+[18.476s]       |                                                                        [01;35m[K^[m[K
+[18.476s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:139:78:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+[18.477s]   139 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b>(0,0)[0[01;31m[K][m[K));
+[18.477s]       |                                                                              [01;31m[K^[m[K
+[18.519s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:140:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kinvimg[m[K’ was not declared in this scope
+[18.520s]   140 |    RCLCPP_INFO(this->get_logger(), std::to_string([01;31m[Kinvimg[m[K.at<cv::Vec3b>(0,0)[1]));
+[18.521s]       |                                                   [01;31m[K^~~~~~[m[K
+[18.522s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:140:70:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[18.523s]   140 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b[01;31m[K>[m[K(0,0)[1]));
+[18.523s]       |                                                                      [01;31m[K^[m[K
+[18.524s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:140:72:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K-Wunused-value[m[K]
+[18.524s]   140 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b>([01;35m[K0[m[K,0)[1]));
+[18.525s]       |                                                                        [01;35m[K^[m[K
+[18.525s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:140:78:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+[18.526s]   140 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b>(0,0)[1[01;31m[K][m[K));
+[18.526s]       |                                                                              [01;31m[K^[m[K
+[18.572s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:141:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kinvimg[m[K’ was not declared in this scope
+[18.573s]   141 |    RCLCPP_INFO(this->get_logger(), std::to_string([01;31m[Kinvimg[m[K.at<cv::Vec3b>(0,0)[2]));
+[18.574s]       |                                                   [01;31m[K^~~~~~[m[K
+[18.575s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:141:70:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[18.575s]   141 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b[01;31m[K>[m[K(0,0)[2]));
+[18.576s]       |                                                                      [01;31m[K^[m[K
+[18.576s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:141:72:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K-Wunused-value[m[K]
+[18.577s]   141 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b>([01;35m[K0[m[K,0)[2]));
+[18.577s]       |                                                                        [01;35m[K^[m[K
+[18.578s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:141:78:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+[18.578s]   141 |    RCLCPP_INFO(this->get_logger(), std::to_string(invimg.at<cv::Vec3b>(0,0)[2[01;31m[K][m[K));
+[18.579s]       |                                                                              [01;31m[K^[m[K
+[29.601s] make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+[29.602s] make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2
+[29.602s] make: *** [Makefile:141: all] Error 2
+[29.613s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4

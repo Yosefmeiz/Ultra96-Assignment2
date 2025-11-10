@@ -1,0 +1,188 @@
+[1.737s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.738s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb4a1f580>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb4a1f580>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffb4a1f9d0>)
+[2.165s] ERROR:colcon.colcon_core.extension_point:Exception loading extension 'colcon_core.package_identification.python_setup_py': module 'importlib_metadata' has no attribute 'EntryPoints'
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 168, in load_extension_points
+    extension_type = load_extension_point(name, value, group)
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 208, in load_extension_point
+    return EntryPoint(name, value, group).load()
+  File "/usr/lib/python3.8/importlib/metadata.py", line 77, in load
+    module = import_module(match.group('module'))
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 848, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 9, in <module>
+    import setuptools
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/__init__.py", line 27, in <module>
+    from .dist import Distribution
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/dist.py", line 30, in <module>
+    from . import (
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/_entry_points.py", line 45, in <module>
+    def validate(eps: metadata.EntryPoints):
+AttributeError: module 'importlib_metadata' has no attribute 'EntryPoints'
+
+[2.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.193s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.193s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mp4d/ros2ws'
+[2.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.274s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'project_ros2_pkg'
+[2.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.276s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.613s] ERROR:colcon.colcon_core.extension_point:Exception loading extension 'colcon_core.package_augmentation.python_setup_py': module 'importlib_metadata' has no attribute 'EntryPoints'
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 168, in load_extension_points
+    extension_type = load_extension_point(name, value, group)
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 208, in load_extension_point
+    return EntryPoint(name, value, group).load()
+  File "/usr/lib/python3.8/importlib/metadata.py", line 77, in load
+    module = import_module(match.group('module'))
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 848, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_augmentation/python_setup_py.py", line 9, in <module>
+    from colcon_python_setup_py.package_identification.python_setup_py import \
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 9, in <module>
+    import setuptools
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/__init__.py", line 27, in <module>
+    from .dist import Distribution
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/dist.py", line 30, in <module>
+    from . import (
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/_entry_points.py", line 45, in <module>
+    def validate(eps: metadata.EntryPoints):
+AttributeError: module 'importlib_metadata' has no attribute 'EntryPoints'
+
+[2.635s] ERROR:colcon.colcon_core.extension_point:Exception loading extension 'colcon_core.package_augmentation.ros_ament_python': module 'importlib_metadata' has no attribute 'EntryPoints'
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 168, in load_extension_points
+    extension_type = load_extension_point(name, value, group)
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 208, in load_extension_point
+    return EntryPoint(name, value, group).load()
+  File "/usr/lib/python3.8/importlib/metadata.py", line 77, in load
+    module = import_module(match.group('module'))
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 848, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/usr/lib/python3/dist-packages/colcon_ros/package_augmentation/ros_ament_python.py", line 8, in <module>
+    from colcon_python_setup_py.package_identification.python_setup_py \
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 9, in <module>
+    import setuptools
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/__init__.py", line 27, in <module>
+    from .dist import Distribution
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/dist.py", line 30, in <module>
+    from . import (
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/_entry_points.py", line 45, in <module>
+    def validate(eps: metadata.EntryPoints):
+AttributeError: module 'importlib_metadata' has no attribute 'EntryPoints'
+
+[2.646s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.647s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.668s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/mp4d/ros2ws/install
+[2.676s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 177 installed packages in /opt/ros/foxy
+[2.687s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[3.064s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'cmake_args' from command line to 'None'
+[3.065s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'cmake_target' from command line to 'None'
+[3.066s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.066s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[3.066s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[3.066s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[3.066s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[3.067s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[3.067s] Level 5:colcon.colcon_core.verb:set package 'project_ros2_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.067s] DEBUG:colcon.colcon_core.verb:Building package 'project_ros2_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mp4d/ros2ws/build/project_ros2_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mp4d/ros2ws/install/project_ros2_pkg', 'merge_install': False, 'path': '/home/mp4d/ros2ws', 'symlink_install': False, 'test_result_base': None}
+[3.069s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.077s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.079s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mp4d/ros2ws' with build type 'ament_cmake'
+[3.080s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mp4d/ros2ws'
+[3.105s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.107s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.107s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.196s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[110.951s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[111.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/mp4d/ros2ws/build/project_ros2_pkg
+[111.484s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(project_ros2_pkg)
+[111.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/mp4d/ros2ws/build/project_ros2_pkg
+[111.606s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg' for CMake module files
+[111.625s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg' for CMake config files
+[111.627s] Level 1:colcon.colcon_core.shell:create_environment_hook('project_ros2_pkg', 'cmake_prefix_path')
+[111.630s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/hook/cmake_prefix_path.ps1'
+[111.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/hook/cmake_prefix_path.dsv'
+[111.669s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/hook/cmake_prefix_path.sh'
+[111.686s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/lib'
+[111.689s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/bin'
+[111.690s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/lib/pkgconfig/project_ros2_pkg.pc'
+[111.692s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/lib/python3.8/site-packages'
+[111.694s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/bin'
+[111.699s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.ps1'
+[111.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.dsv'
+[111.724s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.sh'
+[111.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.bash'
+[111.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.zsh'
+[111.862s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mp4d/ros2ws/install/project_ros2_pkg/share/colcon-core/packages/project_ros2_pkg)
+[111.906s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(project_ros2_pkg)
+[111.908s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg' for CMake module files
+[111.915s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg' for CMake config files
+[111.916s] Level 1:colcon.colcon_core.shell:create_environment_hook('project_ros2_pkg', 'cmake_prefix_path')
+[111.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/hook/cmake_prefix_path.ps1'
+[111.925s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/hook/cmake_prefix_path.dsv'
+[111.930s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/hook/cmake_prefix_path.sh'
+[111.937s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/lib'
+[111.938s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/bin'
+[111.939s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/lib/pkgconfig/project_ros2_pkg.pc'
+[111.942s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/lib/python3.8/site-packages'
+[111.943s] Level 1:colcon.colcon_core.environment:checking '/home/mp4d/ros2ws/install/project_ros2_pkg/bin'
+[111.946s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.ps1'
+[111.953s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.dsv'
+[111.960s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.sh'
+[111.969s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.bash'
+[111.977s] INFO:colcon.colcon_core.shell:Creating package script '/home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.zsh'
+[111.985s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mp4d/ros2ws/install/project_ros2_pkg/share/colcon-core/packages/project_ros2_pkg)
+[111.988s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[111.990s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[111.991s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[111.992s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[112.435s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[112.437s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[112.438s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[112.438s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[112.606s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[112.607s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[112.610s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/install/local_setup.ps1'
+[112.626s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mp4d/ros2ws/install/_local_setup_util_ps1.py'
+[112.654s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/install/setup.ps1'
+[112.671s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/install/local_setup.sh'
+[112.684s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mp4d/ros2ws/install/_local_setup_util_sh.py'
+[112.692s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/install/setup.sh'
+[112.709s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/install/local_setup.bash'
+[112.720s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/install/setup.bash'
+[112.735s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/install/local_setup.zsh'
+[112.748s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/install/setup.zsh'

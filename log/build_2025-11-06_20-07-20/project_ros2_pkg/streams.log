@@ -1,0 +1,44 @@
+[0.144s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[2.595s] [35m[1mScanning dependencies of target image_subscriber[0m
+[2.731s] [ 50%] Built target image_viewer
+[2.861s] [ 75%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[8.250s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[8.251s]    25 | #define LENGTH 0x007fffff // Length in bytes
+[8.251s]       | 
+[8.252s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[8.253s]    24 | #define LENGTH 1800000
+[8.254s]       | 
+[23.903s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[23.903s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[23.904s]    51 |     }[01;35m[K;[m[K
+[23.904s]       |      [01;35m[K^[m[K
+[23.905s]       |      [31m[K-[m[K
+[23.907s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[23.908s]    68 |     }[01;35m[K;[m[K
+[23.909s]       |      [01;35m[K^[m[K
+[23.910s]       |      [31m[K-[m[K
+[24.287s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[24.288s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:65:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kimshow[m[K’ is not a member of ‘[01m[Kcv[m[K’
+[24.289s]    65 |    cv::[01;31m[Kimshow[m[K("image_raw", img);
+[24.289s]       |        [01;31m[K^~~~~~[m[K
+[24.291s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:66:17:[m[K [01;31m[Kerror: [m[K‘[01m[KwaitKey[m[K’ is not a member of ‘[01m[Kcv[m[K’; did you mean ‘[01m[Kwrite[m[K’?
+[24.291s]    66 |             cv::[01;31m[KwaitKey[m[K(1);
+[24.292s]       |                 [01;31m[K^~~~~~~[m[K
+[24.293s]       |                 [32m[Kwrite[m[K
+[24.318s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:79:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[24.319s]    79 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[24.319s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[24.337s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:125:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[24.338s]   125 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[24.338s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[24.350s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:140:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kimshow[m[K’ is not a member of ‘[01m[Kcv[m[K’
+[24.351s]   140 |    cv::[01;31m[Kimshow[m[K("image_inverted", invimg);
+[24.352s]       |        [01;31m[K^~~~~~[m[K
+[24.353s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:141:17:[m[K [01;31m[Kerror: [m[K‘[01m[KwaitKey[m[K’ is not a member of ‘[01m[Kcv[m[K’; did you mean ‘[01m[Kwrite[m[K’?
+[24.353s]   141 |             cv::[01;31m[KwaitKey[m[K(1);
+[24.354s]       |                 [01;31m[K^~~~~~~[m[K
+[24.354s]       |                 [32m[Kwrite[m[K
+[36.248s] make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+[36.256s] make[1]: *** [CMakeFiles/Makefile2:107: CMakeFiles/image_subscriber.dir/all] Error 2
+[36.257s] make: *** [Makefile:141: all] Error 2
+[37.990s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4

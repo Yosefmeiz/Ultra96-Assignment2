@@ -1,0 +1,100 @@
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+   25 | #define LENGTH 0x007fffff // Length in bytes
+      | 
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+   24 | #define LENGTH 1800000
+      | 
+In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[01m[K/home/mp4d/ros2ws/src/lib/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+   51 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/mp4d/ros2ws/src/lib/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+   68 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:34:19:[m[K [01;31m[Kerror: [m[Kexpected identifier before numeric constant
+   34 | #define UIO_DMA_N [01;31m[K0[m[K
+      |                   [01;31m[K^[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:56:30:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KUIO_DMA_N[m[K’
+   56 |         AXIDMAController dma([01;36m[KUIO_DMA_N[m[K, 0x10000);
+      |                              [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:34:19:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before numeric constant
+   34 | #define UIO_DMA_N [01;31m[K0[m[K
+      |                   [01;31m[K^[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:56:30:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KUIO_DMA_N[m[K’
+   56 |         AXIDMAController dma([01;36m[KUIO_DMA_N[m[K, 0x10000);
+      |                              [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:75:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+   75 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:82:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   82 |             [01;31m[Kdma[m[K.MM2SReset();
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:83:10:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   83 |          [01;31m[Kdma[m[K.S2MMReset();
+      |          [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:85:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   85 |             [01;31m[Kdma[m[K.MM2SHalt();
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:86:10:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   86 |          [01;31m[Kdma[m[K.S2MMHalt();
+      |          [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:88:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   88 |             [01;31m[Kdma[m[K.MM2SInterruptEnable();
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:89:10:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   89 |          [01;31m[Kdma[m[K.S2MMInterruptEnable();
+      |          [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:91:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   91 |             [01;31m[Kdma[m[K.MM2SSetSourceAddress(P_START + P_OFFSET);
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:92:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   92 |             [01;31m[Kdma[m[K.S2MMSetDestinationAddress(P_START + P_OFFSET);
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:94:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   94 |             [01;31m[Kdma[m[K.MM2SStart();
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:95:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   95 |             [01;31m[Kdma[m[K.S2MMStart();
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:97:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   97 |             [01;31m[Kdma[m[K.MM2SSetLength(img.rows*img.cols*4);
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:98:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   98 |             [01;31m[Kdma[m[K.S2MMSetLength(img.rows*img.cols*4);
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:99:21:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   99 |             while (![01;31m[Kdma[m[K.MM2SIsSynced())
+      |                     [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:99:25:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[KMM2SIsSynced[m[K’
+   99 |             while [34m[K([m[K!dma.[01;31m[KM[m[K[32m[KM2SIsSynced[m[K())
+      |                   [34m[K~[m[K     [01;31m[K^[m[K[32m[K~~~~~~~~~~~[m[K
+      |                         [32m[K)[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:99:25:[m[K [01;31m[Kerror: [m[K‘[01m[KMM2SIsSynced[m[K’ was not declared in this scope
+   99 |             while (!dma.[01;31m[KMM2SIsSynced[m[K())
+      |                         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:103:20:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+  103 |             while(![01;31m[Kdma[m[K.S2MMIsSynced()) {
+      |                    [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:103:24:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[KS2MMIsSynced[m[K’
+  103 |             while[34m[K([m[K!dma.[01;31m[KS[m[K[32m[K2MMIsSynced[m[K()) {
+      |                  [34m[K~[m[K     [01;31m[K^[m[K[32m[K~~~~~~~~~~~[m[K
+      |                        [32m[K)[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:103:24:[m[K [01;31m[Kerror: [m[K‘[01m[KS2MMIsSynced[m[K’ was not declared in this scope
+  103 |             while(!dma.[01;31m[KS2MMIsSynced[m[K()) {
+      |                        [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:106:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kret[m[K’ was not declared in this scope
+  106 |             [01;31m[Kret[m[K = pmem.gather(u_buff, P_OFFSET, LENGTH);
+      |             [01;31m[K^~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:112:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  112 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kint ImageSubscriber::init_dma()[m[K’:
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:129:3:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+  129 |   [01;35m[K}[m[K
+      |   [01;35m[K^[m[K
+make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

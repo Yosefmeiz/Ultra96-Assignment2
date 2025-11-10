@@ -1,0 +1,8 @@
+CMake Error at CMakeLists.txt:37:
+  Parse error.  Function missing ending ")".  End of file reached.
+
+-- Configuring incomplete, errors occurred!
+See also "/home/mp4d/ros2ws/build/project_ros2_pkg/CMakeFiles/CMakeOutput.log".
+See also "/home/mp4d/ros2ws/build/project_ros2_pkg/CMakeFiles/CMakeError.log".
+
+make: *** [Makefile:310: cmake_check_build_system] Error 1

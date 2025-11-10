@@ -1,0 +1,96 @@
+[0.073s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[0.343s] [35m[1mScanning dependencies of target image_subscriber[0m
+[0.530s] [ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[1.669s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[1.670s]    25 | #define LENGTH 0x007fffff // Length in bytes
+[1.671s]       | 
+[1.672s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[1.672s]    24 | #define LENGTH 1800000
+[1.673s]       | 
+[15.701s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[15.702s] [01m[K/home/mp4d/ros2ws/src/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[15.703s]    51 |     }[01;35m[K;[m[K
+[15.704s]       |      [01;35m[K^[m[K
+[15.705s]       |      [31m[K-[m[K
+[15.705s] [01m[K/home/mp4d/ros2ws/src/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[15.706s]    68 |     }[01;35m[K;[m[K
+[15.706s]       |      [01;35m[K^[m[K
+[15.707s]       |      [31m[K-[m[K
+[15.707s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:55:30:[m[K [01;31m[Kerror: [m[Kexpected identifier before numeric constant
+[15.708s]    55 |         AXIDMAController dma([01;31m[K0[m[K, 0x10000);
+[15.708s]       |                              [01;31m[K^[m[K
+[15.709s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:55:30:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before numeric constant
+[16.010s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[16.011s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:74:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[16.011s]    74 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[16.014s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[16.015s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:81:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.016s]    81 |             [01;31m[Kdma[m[K.MM2SReset();
+[16.016s]       |             [01;31m[K^~~[m[K
+[16.017s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:82:10:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.017s]    82 |          [01;31m[Kdma[m[K.S2MMReset();
+[16.018s]       |          [01;31m[K^~~[m[K
+[16.018s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:84:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.019s]    84 |             [01;31m[Kdma[m[K.MM2SHalt();
+[16.019s]       |             [01;31m[K^~~[m[K
+[16.020s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:85:10:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.020s]    85 |          [01;31m[Kdma[m[K.S2MMHalt();
+[16.021s]       |          [01;31m[K^~~[m[K
+[16.021s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:87:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.022s]    87 |             [01;31m[Kdma[m[K.MM2SInterruptEnable();
+[16.022s]       |             [01;31m[K^~~[m[K
+[16.023s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:88:10:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.023s]    88 |          [01;31m[Kdma[m[K.S2MMInterruptEnable();
+[16.024s]       |          [01;31m[K^~~[m[K
+[16.024s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:90:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.025s]    90 |             [01;31m[Kdma[m[K.MM2SSetSourceAddress(P_START + P_OFFSET);
+[16.025s]       |             [01;31m[K^~~[m[K
+[16.026s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:91:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.027s]    91 |             [01;31m[Kdma[m[K.S2MMSetDestinationAddress(P_START + P_OFFSET);
+[16.027s]       |             [01;31m[K^~~[m[K
+[16.028s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:93:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.028s]    93 |             [01;31m[Kdma[m[K.MM2SStart();
+[16.028s]       |             [01;31m[K^~~[m[K
+[16.029s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:94:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.029s]    94 |             [01;31m[Kdma[m[K.S2MMStart();
+[16.030s]       |             [01;31m[K^~~[m[K
+[16.031s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:96:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.031s]    96 |             [01;31m[Kdma[m[K.MM2SSetLength(img.rows*img.cols*4);
+[16.032s]       |             [01;31m[K^~~[m[K
+[16.032s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:97:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.032s]    97 |             [01;31m[Kdma[m[K.S2MMSetLength(img.rows*img.cols*4);
+[16.033s]       |             [01;31m[K^~~[m[K
+[16.033s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:98:21:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.034s]    98 |             while (![01;31m[Kdma[m[K.MM2SIsSynced())
+[16.034s]       |                     [01;31m[K^~~[m[K
+[16.035s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:98:25:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[KMM2SIsSynced[m[K’
+[16.036s]    98 |             while [34m[K([m[K!dma.[01;31m[KM[m[K[32m[KM2SIsSynced[m[K())
+[16.036s]       |                   [34m[K~[m[K     [01;31m[K^[m[K[32m[K~~~~~~~~~~~[m[K
+[16.037s]       |                         [32m[K)[m[K
+[16.091s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:98:25:[m[K [01;31m[Kerror: [m[K‘[01m[KMM2SIsSynced[m[K’ was not declared in this scope
+[16.092s]    98 |             while (!dma.[01;31m[KMM2SIsSynced[m[K())
+[16.092s]       |                         [01;31m[K^~~~~~~~~~~~[m[K
+[16.093s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:102:20:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[KAXIDMAController ImageSubscriber::dma(int)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[16.093s]   102 |             while(![01;31m[Kdma[m[K.S2MMIsSynced()) {
+[16.094s]       |                    [01;31m[K^~~[m[K
+[16.095s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:102:24:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[KS2MMIsSynced[m[K’
+[16.095s]   102 |             while[34m[K([m[K!dma.[01;31m[KS[m[K[32m[K2MMIsSynced[m[K()) {
+[16.096s]       |                  [34m[K~[m[K     [01;31m[K^[m[K[32m[K~~~~~~~~~~~[m[K
+[16.096s]       |                        [32m[K)[m[K
+[16.167s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:102:24:[m[K [01;31m[Kerror: [m[K‘[01m[KS2MMIsSynced[m[K’ was not declared in this scope
+[16.168s]   102 |             while(!dma.[01;31m[KS2MMIsSynced[m[K()) {
+[16.168s]       |                        [01;31m[K^~~~~~~~~~~~[m[K
+[16.202s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:105:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kret[m[K’ was not declared in this scope
+[16.203s]   105 |             [01;31m[Kret[m[K = pmem.gather(u_buff, P_OFFSET, LENGTH);
+[16.204s]       |             [01;31m[K^~~[m[K
+[16.205s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:111:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[16.205s]   111 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[16.206s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[25.049s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kint ImageSubscriber::init_dma()[m[K’:
+[25.050s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:128:3:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+[25.051s]   128 |   [01;35m[K}[m[K
+[25.051s]       |   [01;35m[K^[m[K
+[26.027s] make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+[26.028s] make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2
+[26.028s] make: *** [Makefile:141: all] Error 2
+[26.042s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4

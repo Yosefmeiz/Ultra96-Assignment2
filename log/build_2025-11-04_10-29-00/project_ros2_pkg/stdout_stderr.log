@@ -1,0 +1,44 @@
+[35m[1mScanning dependencies of target image_subscriber[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+   25 | #define LENGTH 0x007fffff // Length in bytes
+      | 
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+   24 | #define LENGTH 1800000
+      | 
+In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+   51 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+   68 |     }[01;35m[K;[m[K
+      |      [01;35m[K^[m[K
+      |      [31m[K-[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:75:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+   75 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:115:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  115 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+      |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable image_subscriber[0m
+[100%] Built target image_subscriber
+-- Install configuration: ""
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber
+-- Set runtime path of "/home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber" to ""
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/package_run_dependencies/project_ros2_pkg
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/parent_prefix_path/project_ros2_pkg
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.sh
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.sh
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.dsv
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.bash
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.sh
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.zsh
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.dsv
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.dsv
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/packages/project_ros2_pkg
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig.cmake
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig-version.cmake
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.xml

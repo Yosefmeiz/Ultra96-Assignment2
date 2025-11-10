@@ -1,0 +1,79 @@
+[0.000000] (-) TimerEvent: {}
+[0.002131] (project_ros2_pkg) JobQueued: {'identifier': 'project_ros2_pkg', 'dependencies': OrderedDict()}
+[0.003914] (project_ros2_pkg) JobStarted: {'identifier': 'project_ros2_pkg'}
+[0.083597] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'cmake'}
+[0.097979] (-) TimerEvent: {}
+[0.119456] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'build'}
+[0.125096] (project_ros2_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mp4d/ros2ws/build/project_ros2_pkg', '--', '-j4', '-l4'], 'cwd': '/home/mp4d/ros2ws/build/project_ros2_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mp4d'), ('SSH_CLIENT', '10.42.0.1 58090 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/mp4d'), ('OLDPWD', '/home/mp4d/ros2ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('XILINX_XRT', '/usr'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/mp4d/ros2ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'mp4d'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/opt/gradle/gradle-6.3/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/mp4d/ros2ws/install/project_ros2_pkg:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/mp4d/ros2ws/build/project_ros2_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 58090 10.42.0.41 22'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/mp4d/ros2ws/install/project_ros2_pkg:/opt/ros/foxy')]), 'shell': False}
+[0.198233] (-) TimerEvent: {}
+[0.299529] (-) TimerEvent: {}
+[0.400701] (-) TimerEvent: {}
+[0.502283] (-) TimerEvent: {}
+[0.604022] (-) TimerEvent: {}
+[0.708915] (-) TimerEvent: {}
+[0.888023] (-) TimerEvent: {}
+[0.988928] (-) TimerEvent: {}
+[1.089792] (-) TimerEvent: {}
+[1.190631] (-) TimerEvent: {}
+[1.291605] (-) TimerEvent: {}
+[1.393206] (-) TimerEvent: {}
+[1.494845] (-) TimerEvent: {}
+[1.596518] (-) TimerEvent: {}
+[1.697977] (-) TimerEvent: {}
+[1.799663] (-) TimerEvent: {}
+[1.901226] (-) TimerEvent: {}
+[2.002666] (-) TimerEvent: {}
+[2.104080] (-) TimerEvent: {}
+[2.129746] (project_ros2_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target image_subscriber\x1b[0m\n'}
+[2.204421] (-) TimerEvent: {}
+[2.306144] (-) TimerEvent: {}
+[2.349004] (project_ros2_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o\x1b[0m\n'}
+[2.406511] (-) TimerEvent: {}
+[2.508416] (-) TimerEvent: {}
+[2.609702] (-) TimerEvent: {}
+[2.710910] (-) TimerEvent: {}
+[2.811981] (-) TimerEvent: {}
+[2.912903] (-) TimerEvent: {}
+[3.013715] (-) TimerEvent: {}
+[3.114437] (-) TimerEvent: {}
+[3.215149] (-) TimerEvent: {}
+[3.316004] (-) TimerEvent: {}
+[3.416810] (-) TimerEvent: {}
+[3.517452] (-) TimerEvent: {}
+[3.618152] (-) TimerEvent: {}
+[3.719102] (-) TimerEvent: {}
+[3.819936] (-) TimerEvent: {}
+[3.920650] (-) TimerEvent: {}
+[4.021324] (-) TimerEvent: {}
+[4.121959] (-) TimerEvent: {}
+[4.222838] (-) TimerEvent: {}
+[4.324034] (-) TimerEvent: {}
+[4.425059] (-) TimerEvent: {}
+[4.526452] (-) TimerEvent: {}
+[4.628132] (-) TimerEvent: {}
+[4.729736] (-) TimerEvent: {}
+[4.831448] (-) TimerEvent: {}
+[4.933073] (-) TimerEvent: {}
+[5.035237] (-) TimerEvent: {}
+[5.137398] (-) TimerEvent: {}
+[5.239509] (-) TimerEvent: {}
+[5.341809] (-) TimerEvent: {}
+[5.444032] (-) TimerEvent: {}
+[5.546119] (-) TimerEvent: {}
+[5.648166] (-) TimerEvent: {}
+[5.750245] (-) TimerEvent: {}
+[5.880794] (-) TimerEvent: {}
+[5.982885] (-) TimerEvent: {}
+[6.084957] (-) TimerEvent: {}
+[6.187000] (-) TimerEvent: {}
+[6.289084] (-) TimerEvent: {}
+[6.391132] (-) TimerEvent: {}
+[6.493208] (-) TimerEvent: {}
+[6.524517] (project_ros2_pkg) StderrLine: {'line': b'make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Interrupt\n'}
+[6.531864] (project_ros2_pkg) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Interrupt\n'}
+[6.535008] (project_ros2_pkg) StderrLine: {'line': b'make: *** [Makefile:141: all] Interrupt\n'}
+[6.539545] (project_ros2_pkg) CommandEnded: {'returncode': -2}
+[6.593370] (-) TimerEvent: {}
+[6.694572] (-) TimerEvent: {}
+[6.707809] (project_ros2_pkg) JobEnded: {'identifier': 'project_ros2_pkg', 'rc': 'SIGINT'}
+[6.713670] (-) EventReactorShutdown: {}

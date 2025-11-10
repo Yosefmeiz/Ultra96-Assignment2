@@ -1,0 +1,112 @@
+[0.000000] (-) TimerEvent: {}
+[0.001996] (project_ros2_pkg) JobQueued: {'identifier': 'project_ros2_pkg', 'dependencies': OrderedDict()}
+[0.003668] (project_ros2_pkg) JobStarted: {'identifier': 'project_ros2_pkg'}
+[0.061716] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'cmake'}
+[0.066449] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'build'}
+[0.072023] (project_ros2_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mp4d/ros2ws/build/project_ros2_pkg', '--', '-j4', '-l4'], 'cwd': '/home/mp4d/ros2ws/build/project_ros2_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mp4d'), ('SSH_CLIENT', '10.42.0.1 58090 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/mp4d'), ('OLDPWD', '/home/mp4d/ros2ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('XILINX_XRT', '/usr'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/mp4d/ros2ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'mp4d'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/opt/gradle/gradle-6.3/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/mp4d/ros2ws/install/project_ros2_pkg:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/mp4d/ros2ws/build/project_ros2_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 58090 10.42.0.41 22'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/mp4d/ros2ws/install/project_ros2_pkg:/opt/ros/foxy')]), 'shell': False}
+[0.098375] (-) TimerEvent: {}
+[0.202466] (-) TimerEvent: {}
+[0.300667] (project_ros2_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[0.302532] (-) TimerEvent: {}
+[0.403738] (-) TimerEvent: {}
+[0.429829] (project_ros2_pkg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.503972] (-) TimerEvent: {}
+[0.605484] (-) TimerEvent: {}
+[0.706826] (-) TimerEvent: {}
+[0.808431] (-) TimerEvent: {}
+[0.909952] (-) TimerEvent: {}
+[1.011375] (-) TimerEvent: {}
+[1.112903] (-) TimerEvent: {}
+[1.214382] (-) TimerEvent: {}
+[1.315933] (-) TimerEvent: {}
+[1.417326] (-) TimerEvent: {}
+[1.518798] (-) TimerEvent: {}
+[1.620186] (-) TimerEvent: {}
+[1.721801] (-) TimerEvent: {}
+[1.823643] (-) TimerEvent: {}
+[1.925557] (-) TimerEvent: {}
+[1.960677] (project_ros2_pkg) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[2.025875] (-) TimerEvent: {}
+[2.127464] (-) TimerEvent: {}
+[2.229083] (-) TimerEvent: {}
+[2.232463] (project_ros2_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.268074] (project_ros2_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[2.329413] (-) TimerEvent: {}
+[2.430944] (-) TimerEvent: {}
+[2.532662] (-) TimerEvent: {}
+[2.634232] (-) TimerEvent: {}
+[2.735810] (-) TimerEvent: {}
+[2.837570] (-) TimerEvent: {}
+[2.939119] (-) TimerEvent: {}
+[2.984959] (project_ros2_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.039395] (-) TimerEvent: {}
+[3.140931] (-) TimerEvent: {}
+[3.242445] (-) TimerEvent: {}
+[3.343993] (-) TimerEvent: {}
+[3.438236] (project_ros2_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[3.444073] (-) TimerEvent: {}
+[3.454963] (project_ros2_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.544498] (-) TimerEvent: {}
+[3.646115] (-) TimerEvent: {}
+[3.747664] (-) TimerEvent: {}
+[3.849215] (-) TimerEvent: {}
+[3.950748] (-) TimerEvent: {}
+[4.052267] (-) TimerEvent: {}
+[4.153760] (-) TimerEvent: {}
+[4.259337] (-) TimerEvent: {}
+[4.360928] (-) TimerEvent: {}
+[4.462412] (-) TimerEvent: {}
+[4.563887] (-) TimerEvent: {}
+[4.665465] (-) TimerEvent: {}
+[4.766988] (-) TimerEvent: {}
+[4.819877] (project_ros2_pkg) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[4.867283] (-) TimerEvent: {}
+[4.968722] (-) TimerEvent: {}
+[5.070091] (-) TimerEvent: {}
+[5.171604] (-) TimerEvent: {}
+[5.273069] (-) TimerEvent: {}
+[5.374400] (-) TimerEvent: {}
+[5.475812] (-) TimerEvent: {}
+[5.577343] (-) TimerEvent: {}
+[5.678813] (-) TimerEvent: {}
+[5.780330] (-) TimerEvent: {}
+[5.881865] (-) TimerEvent: {}
+[5.900044] (project_ros2_pkg) StdoutLine: {'line': b'-- Found cv_bridge: 3.0.7 (/opt/ros/foxy/share/cv_bridge/cmake)\n'}
+[5.982139] (-) TimerEvent: {}
+[6.021906] (project_ros2_pkg) StderrLine: {'line': b'CMake Error at CMakeLists.txt:24 (target_include_directories):\n'}
+[6.023362] (project_ros2_pkg) StderrLine: {'line': b'  Cannot specify include directories for target "image_subscriber" which is\n'}
+[6.023980] (project_ros2_pkg) StderrLine: {'line': b'  not built by this project.\n'}
+[6.024495] (project_ros2_pkg) StderrLine: {'line': b'\n'}
+[6.025069] (project_ros2_pkg) StderrLine: {'line': b'\n'}
+[6.082284] (-) TimerEvent: {}
+[6.110425] (project_ros2_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)\n'}
+[6.182563] (-) TimerEvent: {}
+[6.284024] (-) TimerEvent: {}
+[6.385534] (-) TimerEvent: {}
+[6.487110] (-) TimerEvent: {}
+[6.588808] (-) TimerEvent: {}
+[6.668824] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[6.689049] (-) TimerEvent: {}
+[6.779114] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[6.780615] (project_ros2_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[6.781328] (project_ros2_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[6.789194] (-) TimerEvent: {}
+[6.863075] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[6.864410] (project_ros2_pkg) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[6.878609] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[6.889422] (-) TimerEvent: {}
+[6.905204] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.920160] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257\n"}
+[6.989724] (-) TimerEvent: {}
+[7.004301] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[7.005639] (project_ros2_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[7.019794] (project_ros2_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[7.039487] (project_ros2_pkg) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[7.040810] (project_ros2_pkg) StdoutLine: {'line': b'See also "/home/mp4d/ros2ws/build/project_ros2_pkg/CMakeFiles/CMakeOutput.log".\n'}
+[7.041441] (project_ros2_pkg) StdoutLine: {'line': b'See also "/home/mp4d/ros2ws/build/project_ros2_pkg/CMakeFiles/CMakeError.log".\n'}
+[7.090121] (-) TimerEvent: {}
+[7.108372] (project_ros2_pkg) StderrLine: {'line': b'make: *** [Makefile:266: cmake_check_build_system] Error 1\n'}
+[7.121360] (project_ros2_pkg) CommandEnded: {'returncode': 2}
+[7.193037] (-) TimerEvent: {}
+[7.239166] (project_ros2_pkg) JobEnded: {'identifier': 'project_ros2_pkg', 'rc': 2}
+[7.245312] (-) EventReactorShutdown: {}

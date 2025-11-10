@@ -1,0 +1,22 @@
+[35m[1mScanning dependencies of target image_subscriber[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[100%] [32m[1mLinking CXX executable image_subscriber[0m
+[100%] Built target image_subscriber
+-- Install configuration: ""
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber
+-- Set runtime path of "/home/mp4d/ros2ws/install/project_ros2_pkg/lib/project_ros2_pkg/image_subscriber" to ""
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/package_run_dependencies/project_ros2_pkg
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/parent_prefix_path/project_ros2_pkg
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.sh
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.sh
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/environment/path.dsv
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.bash
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.sh
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.zsh
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/local_setup.dsv
+-- Installing: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.dsv
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/ament_index/resource_index/packages/project_ros2_pkg
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig.cmake
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/cmake/project_ros2_pkgConfig-version.cmake
+-- Up-to-date: /home/mp4d/ros2ws/install/project_ros2_pkg/share/project_ros2_pkg/package.xml

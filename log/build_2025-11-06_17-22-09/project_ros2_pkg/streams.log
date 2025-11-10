@@ -1,0 +1,39 @@
+[0.125s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[1.810s] [35m[1mScanning dependencies of target image_subscriber[0m
+[2.037s] [ 50%] [32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o[0m
+[7.402s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:[m[K [01;35m[Kwarning: [m[K"LENGTH" redefined
+[7.403s]    25 | #define LENGTH 0x007fffff // Length in bytes
+[7.403s]       | 
+[7.404s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[7.404s]    24 | #define LENGTH 1800000
+[7.405s]       | 
+[21.609s] In file included from [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21[m[K:
+[21.610s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:51:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[21.611s]    51 |     }[01;35m[K;[m[K
+[21.611s]       |      [01;35m[K^[m[K
+[21.612s]       |      [31m[K-[m[K
+[21.612s] [01m[K/home/mp4d/ros2ws/include/reserved_mem.hpp:68:6:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K-Wpedantic[m[K]
+[21.613s]    68 |     }[01;35m[K;[m[K
+[21.614s]       |      [01;35m[K^[m[K
+[21.614s]       |      [31m[K-[m[K
+[21.758s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:59:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+[21.759s]    59 |   [01;31m[Kros[m[K::Publisher pub_img = node.advertise<sensor_msgs::Image>("/image_inverted", queuesize);
+[21.760s]       |   [01;31m[K^~~[m[K
+[21.760s]       |   [32m[Kcos[m[K
+[21.961s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:[m[K In member function ‘[01m[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)[m[K’:
+[21.962s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:77:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[21.963s]    77 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[21.964s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[21.980s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:123:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Klong unsigned int[m[K’ [[01;35m[K-Wsign-compare[m[K]
+[21.981s]   123 |             for (int i = 0; [01;35m[Ki < sizeof(uint32_t)[m[K; i++)
+[21.982s]       |                             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[21.997s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:143:39:[m[K [01;31m[Kerror: [m[Kdeclaration of ‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr msg[m[K’ shadows a parameter
+[21.997s]   143 |    sensor_msgs::msg::Image::SharedPtr [01;31m[Kmsg[m[K = cv_bridge::CvImage(std_msgs::msg::Header(), "bgr8", invimg).toImageMsg();
+[21.998s]       |                                       [01;31m[K^~~[m[K
+[22.060s] [01m[K/home/mp4d/ros2ws/src/image_subscriber.cpp:144:4:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_img[m[K’ was not declared in this scope
+[22.061s]   144 |    [01;31m[Kpub_img[m[K.publish(msg);
+[22.061s]       |    [01;31m[K^~~~~~~[m[K
+[32.284s] make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1
+[32.286s] make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2
+[32.287s] make: *** [Makefile:141: all] Error 2
+[32.320s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4

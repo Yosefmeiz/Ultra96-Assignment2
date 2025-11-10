@@ -1,0 +1,3 @@
+[0.201s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[1.572s] [35m[1mScanning dependencies of target image_viewer[0m
+[1.980s] [ 25%] [32mBuilding CXX object CMakeFiles/image_viewer.dir/src/image_viewer.cpp.o[0m

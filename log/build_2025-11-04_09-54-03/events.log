@@ -1,0 +1,376 @@
+[0.000000] (-) TimerEvent: {}
+[0.002383] (project_ros2_pkg) JobQueued: {'identifier': 'project_ros2_pkg', 'dependencies': OrderedDict()}
+[0.003698] (project_ros2_pkg) JobStarted: {'identifier': 'project_ros2_pkg'}
+[0.061108] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'cmake'}
+[0.065865] (project_ros2_pkg) JobProgress: {'identifier': 'project_ros2_pkg', 'progress': 'build'}
+[0.071501] (project_ros2_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mp4d/ros2ws/build/project_ros2_pkg', '--', '-j4', '-l4'], 'cwd': '/home/mp4d/ros2ws/build/project_ros2_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mp4d'), ('SSH_CLIENT', '10.42.0.1 58090 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/mp4d'), ('OLDPWD', '/home/mp4d/ros2ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('XILINX_XRT', '/usr'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/mp4d/ros2ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'mp4d'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin:/opt/gradle/gradle-6.3/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/mp4d/ros2ws/install/project_ros2_pkg:/opt/ros/foxy'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/mp4d/ros2ws/build/project_ros2_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 58090 10.42.0.41 22'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/mp4d/ros2ws/install/project_ros2_pkg:/opt/ros/foxy')]), 'shell': False}
+[0.099382] (-) TimerEvent: {}
+[0.202199] (-) TimerEvent: {}
+[0.303952] (-) TimerEvent: {}
+[0.347513] (project_ros2_pkg) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target image_subscriber\x1b[0m\n'}
+[0.404318] (-) TimerEvent: {}
+[0.505981] (-) TimerEvent: {}
+[0.531372] (project_ros2_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o\x1b[0m\n'}
+[0.606384] (-) TimerEvent: {}
+[0.708107] (-) TimerEvent: {}
+[0.809869] (-) TimerEvent: {}
+[0.911720] (-) TimerEvent: {}
+[1.013434] (-) TimerEvent: {}
+[1.115337] (-) TimerEvent: {}
+[1.217057] (-) TimerEvent: {}
+[1.318798] (-) TimerEvent: {}
+[1.420451] (-) TimerEvent: {}
+[1.522144] (-) TimerEvent: {}
+[1.623834] (-) TimerEvent: {}
+[1.725703] (-) TimerEvent: {}
+[1.827455] (-) TimerEvent: {}
+[1.929100] (-) TimerEvent: {}
+[2.030778] (-) TimerEvent: {}
+[2.132429] (-) TimerEvent: {}
+[2.218996] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K"LENGTH" redefined\n'}
+[2.220633] (project_ros2_pkg) StderrLine: {'line': b'   25 | #define LENGTH 0x007fffff // Length in bytes\n'}
+[2.221267] (project_ros2_pkg) StderrLine: {'line': b'      | \n'}
+[2.221776] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthis is the location of the previous definition\n'}
+[2.222347] (project_ros2_pkg) StderrLine: {'line': b'   24 | #define LENGTH 1800000\n'}
+[2.222846] (project_ros2_pkg) StderrLine: {'line': b'      | \n'}
+[2.232441] (-) TimerEvent: {}
+[2.333698] (-) TimerEvent: {}
+[2.436845] (-) TimerEvent: {}
+[2.539015] (-) TimerEvent: {}
+[2.640944] (-) TimerEvent: {}
+[2.742745] (-) TimerEvent: {}
+[2.844513] (-) TimerEvent: {}
+[2.946323] (-) TimerEvent: {}
+[3.048163] (-) TimerEvent: {}
+[3.150043] (-) TimerEvent: {}
+[3.251880] (-) TimerEvent: {}
+[3.353616] (-) TimerEvent: {}
+[3.455500] (-) TimerEvent: {}
+[3.557284] (-) TimerEvent: {}
+[3.659164] (-) TimerEvent: {}
+[3.761004] (-) TimerEvent: {}
+[3.862875] (-) TimerEvent: {}
+[3.964602] (-) TimerEvent: {}
+[4.066450] (-) TimerEvent: {}
+[4.168235] (-) TimerEvent: {}
+[4.270428] (-) TimerEvent: {}
+[4.372212] (-) TimerEvent: {}
+[4.473983] (-) TimerEvent: {}
+[4.575770] (-) TimerEvent: {}
+[4.677644] (-) TimerEvent: {}
+[4.779419] (-) TimerEvent: {}
+[4.881190] (-) TimerEvent: {}
+[4.983052] (-) TimerEvent: {}
+[5.084860] (-) TimerEvent: {}
+[5.186809] (-) TimerEvent: {}
+[5.288520] (-) TimerEvent: {}
+[5.390238] (-) TimerEvent: {}
+[5.492007] (-) TimerEvent: {}
+[5.593790] (-) TimerEvent: {}
+[5.695658] (-) TimerEvent: {}
+[5.797456] (-) TimerEvent: {}
+[5.899262] (-) TimerEvent: {}
+[6.001046] (-) TimerEvent: {}
+[6.102843] (-) TimerEvent: {}
+[6.204630] (-) TimerEvent: {}
+[6.306442] (-) TimerEvent: {}
+[6.408223] (-) TimerEvent: {}
+[6.510059] (-) TimerEvent: {}
+[6.611853] (-) TimerEvent: {}
+[6.713645] (-) TimerEvent: {}
+[6.815475] (-) TimerEvent: {}
+[6.917185] (-) TimerEvent: {}
+[7.018964] (-) TimerEvent: {}
+[7.120749] (-) TimerEvent: {}
+[7.222469] (-) TimerEvent: {}
+[7.324204] (-) TimerEvent: {}
+[7.426089] (-) TimerEvent: {}
+[7.527901] (-) TimerEvent: {}
+[7.629652] (-) TimerEvent: {}
+[7.731585] (-) TimerEvent: {}
+[7.833460] (-) TimerEvent: {}
+[7.935425] (-) TimerEvent: {}
+[8.037336] (-) TimerEvent: {}
+[8.139310] (-) TimerEvent: {}
+[8.241255] (-) TimerEvent: {}
+[8.343267] (-) TimerEvent: {}
+[8.445118] (-) TimerEvent: {}
+[8.546999] (-) TimerEvent: {}
+[8.648919] (-) TimerEvent: {}
+[8.750812] (-) TimerEvent: {}
+[8.852709] (-) TimerEvent: {}
+[8.954670] (-) TimerEvent: {}
+[9.056523] (-) TimerEvent: {}
+[9.158497] (-) TimerEvent: {}
+[9.260332] (-) TimerEvent: {}
+[9.362345] (-) TimerEvent: {}
+[9.464271] (-) TimerEvent: {}
+[9.566208] (-) TimerEvent: {}
+[9.668104] (-) TimerEvent: {}
+[9.770065] (-) TimerEvent: {}
+[9.871954] (-) TimerEvent: {}
+[9.973863] (-) TimerEvent: {}
+[10.075728] (-) TimerEvent: {}
+[10.177581] (-) TimerEvent: {}
+[10.279468] (-) TimerEvent: {}
+[10.381328] (-) TimerEvent: {}
+[10.483279] (-) TimerEvent: {}
+[10.585136] (-) TimerEvent: {}
+[10.687027] (-) TimerEvent: {}
+[10.788898] (-) TimerEvent: {}
+[10.890902] (-) TimerEvent: {}
+[10.992849] (-) TimerEvent: {}
+[11.094780] (-) TimerEvent: {}
+[11.196682] (-) TimerEvent: {}
+[11.298617] (-) TimerEvent: {}
+[11.400481] (-) TimerEvent: {}
+[11.502260] (-) TimerEvent: {}
+[11.604112] (-) TimerEvent: {}
+[11.706037] (-) TimerEvent: {}
+[11.807919] (-) TimerEvent: {}
+[11.909782] (-) TimerEvent: {}
+[12.011672] (-) TimerEvent: {}
+[12.113676] (-) TimerEvent: {}
+[12.215601] (-) TimerEvent: {}
+[12.317428] (-) TimerEvent: {}
+[12.419397] (-) TimerEvent: {}
+[12.521271] (-) TimerEvent: {}
+[12.623186] (-) TimerEvent: {}
+[12.725027] (-) TimerEvent: {}
+[12.827032] (-) TimerEvent: {}
+[12.928916] (-) TimerEvent: {}
+[13.030812] (-) TimerEvent: {}
+[13.132655] (-) TimerEvent: {}
+[13.234541] (-) TimerEvent: {}
+[13.336466] (-) TimerEvent: {}
+[13.438369] (-) TimerEvent: {}
+[13.540314] (-) TimerEvent: {}
+[13.642105] (-) TimerEvent: {}
+[13.743850] (-) TimerEvent: {}
+[13.845561] (-) TimerEvent: {}
+[13.947295] (-) TimerEvent: {}
+[14.048998] (-) TimerEvent: {}
+[14.150751] (-) TimerEvent: {}
+[14.252458] (-) TimerEvent: {}
+[14.354246] (-) TimerEvent: {}
+[14.456143] (-) TimerEvent: {}
+[14.557970] (-) TimerEvent: {}
+[14.659713] (-) TimerEvent: {}
+[14.761453] (-) TimerEvent: {}
+[14.863353] (-) TimerEvent: {}
+[14.965100] (-) TimerEvent: {}
+[15.066949] (-) TimerEvent: {}
+[15.168750] (-) TimerEvent: {}
+[15.270661] (-) TimerEvent: {}
+[15.372550] (-) TimerEvent: {}
+[15.474515] (-) TimerEvent: {}
+[15.576367] (-) TimerEvent: {}
+[15.678341] (-) TimerEvent: {}
+[15.780165] (-) TimerEvent: {}
+[15.882110] (-) TimerEvent: {}
+[15.983906] (-) TimerEvent: {}
+[16.085767] (-) TimerEvent: {}
+[16.187636] (-) TimerEvent: {}
+[16.289477] (-) TimerEvent: {}
+[16.391434] (-) TimerEvent: {}
+[16.397999] (project_ros2_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:21\x1b[m\x1b[K:\n'}
+[16.399555] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/lib/reserved_mem.hpp:51:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[16.400332] (project_ros2_pkg) StderrLine: {'line': b'   51 |     }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[16.401126] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[16.402502] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[31m\x1b[K-\x1b[m\x1b[K\n'}
+[16.403131] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/lib/reserved_mem.hpp:68:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wpedantic\x1b[m\x1b[K]\n'}
+[16.403703] (project_ros2_pkg) StderrLine: {'line': b'   68 |     }\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[16.404245] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[16.404774] (project_ros2_pkg) StderrLine: {'line': b'      |      \x1b[31m\x1b[K-\x1b[m\x1b[K\n'}
+[16.405295] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:34:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected identifier before numeric constant\n'}
+[16.405892] (project_ros2_pkg) StderrLine: {'line': b'   34 | #define UIO_DMA_N \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[16.406458] (project_ros2_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.406990] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:56:30:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KUIO_DMA_N\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.407535] (project_ros2_pkg) StderrLine: {'line': b'   56 |         AXIDMAController dma(\x1b[01;36m\x1b[KUIO_DMA_N\x1b[m\x1b[K, 0x10000);\n'}
+[16.408065] (project_ros2_pkg) StderrLine: {'line': b'      |                              \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[16.408597] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:34:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K,\x1b[m\x1b[K\xe2\x80\x99 or \xe2\x80\x98\x1b[01m\x1b[K...\x1b[m\x1b[K\xe2\x80\x99 before numeric constant\n'}
+[16.409130] (project_ros2_pkg) StderrLine: {'line': b'   34 | #define UIO_DMA_N \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[16.409649] (project_ros2_pkg) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[16.410241] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:56:30:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KUIO_DMA_N\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.410861] (project_ros2_pkg) StderrLine: {'line': b'   56 |         AXIDMAController dma(\x1b[01;36m\x1b[KUIO_DMA_N\x1b[m\x1b[K, 0x10000);\n'}
+[16.411378] (project_ros2_pkg) StderrLine: {'line': b'      |                              \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[16.491776] (-) TimerEvent: {}
+[16.593632] (-) TimerEvent: {}
+[16.695488] (-) TimerEvent: {}
+[16.707373] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ImageSubscriber::onImageMsg(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.708781] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:75:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[16.709542] (project_ros2_pkg) StderrLine: {'line': b'   75 |             for (int i = 0; \x1b[01;35m\x1b[Ki < sizeof(uint32_t)\x1b[m\x1b[K; i++)\n'}
+[16.710274] (project_ros2_pkg) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.712308] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:82:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.713638] (project_ros2_pkg) StderrLine: {'line': b'   82 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SReset();\n'}
+[16.714337] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.714890] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:83:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.715417] (project_ros2_pkg) StderrLine: {'line': b'   83 |          \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMReset();\n'}
+[16.715930] (project_ros2_pkg) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.716440] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:85:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.717058] (project_ros2_pkg) StderrLine: {'line': b'   85 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SHalt();\n'}
+[16.717565] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.718119] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:86:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.718637] (project_ros2_pkg) StderrLine: {'line': b'   86 |          \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMHalt();\n'}
+[16.719141] (project_ros2_pkg) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.719645] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:88:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.720208] (project_ros2_pkg) StderrLine: {'line': b'   88 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SInterruptEnable();\n'}
+[16.720732] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.721230] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:89:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.721737] (project_ros2_pkg) StderrLine: {'line': b'   89 |          \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMInterruptEnable();\n'}
+[16.722265] (project_ros2_pkg) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.722770] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:91:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.723277] (project_ros2_pkg) StderrLine: {'line': b'   91 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SSetSourceAddress(P_START + P_OFFSET);\n'}
+[16.723781] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.724279] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:92:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.724788] (project_ros2_pkg) StderrLine: {'line': b'   92 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMSetDestinationAddress(P_START + P_OFFSET);\n'}
+[16.725290] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.725788] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:94:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.726321] (project_ros2_pkg) StderrLine: {'line': b'   94 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SStart();\n'}
+[16.726822] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.727321] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:95:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.727833] (project_ros2_pkg) StderrLine: {'line': b'   95 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMStart();\n'}
+[16.728332] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.728831] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:97:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.729338] (project_ros2_pkg) StderrLine: {'line': b'   97 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SSetLength(img.rows*img.cols*4);\n'}
+[16.729882] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.730396] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:98:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.730902] (project_ros2_pkg) StderrLine: {'line': b'   98 |             \x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMSetLength(img.rows*img.cols*4);\n'}
+[16.731405] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.731903] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:99:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.732410] (project_ros2_pkg) StderrLine: {'line': b'   99 |             while (!\x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.MM2SIsSynced())\n'}
+[16.732915] (project_ros2_pkg) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.733414] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:99:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[KMM2SIsSynced\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.733935] (project_ros2_pkg) StderrLine: {'line': b'   99 |             while \x1b[34m\x1b[K(\x1b[m\x1b[K!dma.\x1b[01;31m\x1b[KM\x1b[m\x1b[K\x1b[32m\x1b[KM2SIsSynced\x1b[m\x1b[K())\n'}
+[16.734475] (project_ros2_pkg) StderrLine: {'line': b'      |                   \x1b[34m\x1b[K~\x1b[m\x1b[K     \x1b[01;31m\x1b[K^\x1b[m\x1b[K\x1b[32m\x1b[K~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.734983] (project_ros2_pkg) StderrLine: {'line': b'      |                         \x1b[32m\x1b[K)\x1b[m\x1b[K\n'}
+[16.788068] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:99:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KMM2SIsSynced\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.789646] (project_ros2_pkg) StderrLine: {'line': b'   99 |             while (!dma.\x1b[01;31m\x1b[KMM2SIsSynced\x1b[m\x1b[K())\n'}
+[16.790388] (project_ros2_pkg) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.790941] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:103:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of member function \xe2\x80\x98\x1b[01m\x1b[KAXIDMAController ImageSubscriber::dma(int)\x1b[m\x1b[K\xe2\x80\x99 (did you forget the \xe2\x80\x98\x1b[01m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 ?)\n'}
+[16.791462] (project_ros2_pkg) StderrLine: {'line': b'  103 |             while(!\x1b[01;31m\x1b[Kdma\x1b[m\x1b[K.S2MMIsSynced()) {\n'}
+[16.791967] (project_ros2_pkg) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.792469] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:103:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[KS2MMIsSynced\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.792981] (project_ros2_pkg) StderrLine: {'line': b'  103 |             while\x1b[34m\x1b[K(\x1b[m\x1b[K!dma.\x1b[01;31m\x1b[KS\x1b[m\x1b[K\x1b[32m\x1b[K2MMIsSynced\x1b[m\x1b[K()) {\n'}
+[16.793584] (project_ros2_pkg) StderrLine: {'line': b'      |                  \x1b[34m\x1b[K~\x1b[m\x1b[K     \x1b[01;31m\x1b[K^\x1b[m\x1b[K\x1b[32m\x1b[K~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.794159] (project_ros2_pkg) StderrLine: {'line': b'      |                        \x1b[32m\x1b[K)\x1b[m\x1b[K\n'}
+[16.795508] (-) TimerEvent: {}
+[16.864188] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:103:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KS2MMIsSynced\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.865562] (project_ros2_pkg) StderrLine: {'line': b'  103 |             while(!dma.\x1b[01;31m\x1b[KS2MMIsSynced\x1b[m\x1b[K()) {\n'}
+[16.866275] (project_ros2_pkg) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.895962] (-) TimerEvent: {}
+[16.898332] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:106:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kret\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[16.899545] (project_ros2_pkg) StderrLine: {'line': b'  106 |             \x1b[01;31m\x1b[Kret\x1b[m\x1b[K = pmem.gather(u_buff, P_OFFSET, LENGTH);\n'}
+[16.900623] (project_ros2_pkg) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[16.901254] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:112:31:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[16.901903] (project_ros2_pkg) StderrLine: {'line': b'  112 |             for (int i = 0; \x1b[01;35m\x1b[Ki < sizeof(uint32_t)\x1b[m\x1b[K; i++)\n'}
+[16.902507] (project_ros2_pkg) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.996338] (-) TimerEvent: {}
+[17.098232] (-) TimerEvent: {}
+[17.200058] (-) TimerEvent: {}
+[17.302016] (-) TimerEvent: {}
+[17.403929] (-) TimerEvent: {}
+[17.505884] (-) TimerEvent: {}
+[17.607794] (-) TimerEvent: {}
+[17.709666] (-) TimerEvent: {}
+[17.811607] (-) TimerEvent: {}
+[17.913440] (-) TimerEvent: {}
+[18.015325] (-) TimerEvent: {}
+[18.117150] (-) TimerEvent: {}
+[18.219152] (-) TimerEvent: {}
+[18.320980] (-) TimerEvent: {}
+[18.422844] (-) TimerEvent: {}
+[18.524707] (-) TimerEvent: {}
+[18.626650] (-) TimerEvent: {}
+[18.728499] (-) TimerEvent: {}
+[18.830402] (-) TimerEvent: {}
+[18.932232] (-) TimerEvent: {}
+[19.034209] (-) TimerEvent: {}
+[19.135977] (-) TimerEvent: {}
+[19.237911] (-) TimerEvent: {}
+[19.339728] (-) TimerEvent: {}
+[19.441560] (-) TimerEvent: {}
+[19.543492] (-) TimerEvent: {}
+[19.645422] (-) TimerEvent: {}
+[19.747364] (-) TimerEvent: {}
+[19.849250] (-) TimerEvent: {}
+[19.951127] (-) TimerEvent: {}
+[20.052959] (-) TimerEvent: {}
+[20.154871] (-) TimerEvent: {}
+[20.256641] (-) TimerEvent: {}
+[20.358554] (-) TimerEvent: {}
+[20.460423] (-) TimerEvent: {}
+[20.562252] (-) TimerEvent: {}
+[20.664102] (-) TimerEvent: {}
+[20.766006] (-) TimerEvent: {}
+[20.867876] (-) TimerEvent: {}
+[20.969745] (-) TimerEvent: {}
+[21.071666] (-) TimerEvent: {}
+[21.173507] (-) TimerEvent: {}
+[21.275371] (-) TimerEvent: {}
+[21.377325] (-) TimerEvent: {}
+[21.479296] (-) TimerEvent: {}
+[21.581197] (-) TimerEvent: {}
+[21.683135] (-) TimerEvent: {}
+[21.784956] (-) TimerEvent: {}
+[21.886823] (-) TimerEvent: {}
+[21.988663] (-) TimerEvent: {}
+[22.090557] (-) TimerEvent: {}
+[22.192383] (-) TimerEvent: {}
+[22.294235] (-) TimerEvent: {}
+[22.396099] (-) TimerEvent: {}
+[22.498014] (-) TimerEvent: {}
+[22.599855] (-) TimerEvent: {}
+[22.701740] (-) TimerEvent: {}
+[22.803653] (-) TimerEvent: {}
+[22.905507] (-) TimerEvent: {}
+[23.007411] (-) TimerEvent: {}
+[23.109288] (-) TimerEvent: {}
+[23.211193] (-) TimerEvent: {}
+[23.313092] (-) TimerEvent: {}
+[23.415015] (-) TimerEvent: {}
+[23.516872] (-) TimerEvent: {}
+[23.618742] (-) TimerEvent: {}
+[23.720588] (-) TimerEvent: {}
+[23.822481] (-) TimerEvent: {}
+[23.924311] (-) TimerEvent: {}
+[24.026207] (-) TimerEvent: {}
+[24.128068] (-) TimerEvent: {}
+[24.229964] (-) TimerEvent: {}
+[24.331790] (-) TimerEvent: {}
+[24.433712] (-) TimerEvent: {}
+[24.535593] (-) TimerEvent: {}
+[24.637441] (-) TimerEvent: {}
+[24.739310] (-) TimerEvent: {}
+[24.841275] (-) TimerEvent: {}
+[24.943205] (-) TimerEvent: {}
+[25.045023] (-) TimerEvent: {}
+[25.146780] (-) TimerEvent: {}
+[25.248492] (-) TimerEvent: {}
+[25.350244] (-) TimerEvent: {}
+[25.451974] (-) TimerEvent: {}
+[25.553695] (-) TimerEvent: {}
+[25.655463] (-) TimerEvent: {}
+[25.757157] (-) TimerEvent: {}
+[25.816982] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint ImageSubscriber::init_dma()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[25.818425] (project_ros2_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mp4d/ros2ws/src/image_subscriber.cpp:129:3:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcontrol reaches end of non-void function [\x1b[01;35m\x1b[K-Wreturn-type\x1b[m\x1b[K]\n'}
+[25.819080] (project_ros2_pkg) StderrLine: {'line': b'  129 |   \x1b[01;35m\x1b[K}\x1b[m\x1b[K\n'}
+[25.819614] (project_ros2_pkg) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[25.857476] (-) TimerEvent: {}
+[25.959235] (-) TimerEvent: {}
+[26.061113] (-) TimerEvent: {}
+[26.163035] (-) TimerEvent: {}
+[26.264905] (-) TimerEvent: {}
+[26.366838] (-) TimerEvent: {}
+[26.468750] (-) TimerEvent: {}
+[26.570707] (-) TimerEvent: {}
+[26.672548] (-) TimerEvent: {}
+[26.774350] (-) TimerEvent: {}
+[26.876506] (-) TimerEvent: {}
+[26.879601] (project_ros2_pkg) StderrLine: {'line': b'make[2]: *** [CMakeFiles/image_subscriber.dir/build.make:63: CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o] Error 1\n'}
+[26.880947] (project_ros2_pkg) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:78: CMakeFiles/image_subscriber.dir/all] Error 2\n'}
+[26.881641] (project_ros2_pkg) StderrLine: {'line': b'make: *** [Makefile:141: all] Error 2\n'}
+[26.893356] (project_ros2_pkg) CommandEnded: {'returncode': 2}
+[26.976981] (-) TimerEvent: {}
+[27.011603] (project_ros2_pkg) JobEnded: {'identifier': 'project_ros2_pkg', 'rc': 2}
+[27.018636] (-) EventReactorShutdown: {}

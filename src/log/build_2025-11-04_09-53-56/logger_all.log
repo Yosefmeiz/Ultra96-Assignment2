@@ -1,0 +1,217 @@
+[1.199s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.200s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffa4c4c520>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffa4c4c520>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffa4c4c970>)
+[1.502s] ERROR:colcon.colcon_core.extension_point:Exception loading extension 'colcon_core.package_identification.python_setup_py': module 'importlib_metadata' has no attribute 'EntryPoints'
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 168, in load_extension_points
+    extension_type = load_extension_point(name, value, group)
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 208, in load_extension_point
+    return EntryPoint(name, value, group).load()
+  File "/usr/lib/python3.8/importlib/metadata.py", line 77, in load
+    module = import_module(match.group('module'))
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 848, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 9, in <module>
+    import setuptools
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/__init__.py", line 27, in <module>
+    from .dist import Distribution
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/dist.py", line 30, in <module>
+    from . import (
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/_entry_points.py", line 45, in <module>
+    def validate(eps: metadata.EntryPoints):
+AttributeError: module 'importlib_metadata' has no attribute 'EntryPoints'
+
+[1.516s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.517s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.517s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.518s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.518s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.518s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.519s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mp4d/ros2ws/src'
+[1.519s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.520s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.520s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.521s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.521s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.521s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.522s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.522s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.522s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.547s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.547s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.548s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.549s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.549s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.549s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.550s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.551s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.551s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.551s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extensions ['ignore', 'ignore_ament_install']
+[1.552s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'ignore'
+[1.552s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'ignore_ament_install'
+[1.553s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extensions ['colcon_pkg']
+[1.553s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'colcon_pkg'
+[1.553s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extensions ['colcon_meta']
+[1.553s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'colcon_meta'
+[1.554s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extensions ['ros']
+[1.554s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'ros'
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extensions ['cmake', 'python']
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'cmake'
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(lib) by extension 'python'
+[1.556s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extensions ['ignore', 'ignore_ament_install']
+[1.556s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'ignore'
+[1.557s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'ignore_ament_install'
+[1.557s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extensions ['colcon_pkg']
+[1.557s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'colcon_pkg'
+[1.558s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extensions ['colcon_meta']
+[1.558s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'colcon_meta'
+[1.558s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extensions ['ros']
+[1.558s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'ros'
+[1.559s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extensions ['cmake', 'python']
+[1.559s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'cmake'
+[1.559s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver) by extension 'python'
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extensions ['ignore', 'ignore_ament_install']
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'ignore'
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'ignore_ament_install'
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extensions ['colcon_pkg']
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'colcon_pkg'
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extensions ['colcon_meta']
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'colcon_meta'
+[1.562s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extensions ['ros']
+[1.563s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'ros'
+[1.563s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extensions ['cmake', 'python']
+[1.563s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'cmake'
+[1.564s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/include) by extension 'python'
+[1.564s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extensions ['ignore', 'ignore_ament_install']
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'ignore'
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'ignore_ament_install'
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extensions ['colcon_pkg']
+[1.566s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'colcon_pkg'
+[1.566s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extensions ['colcon_meta']
+[1.566s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'colcon_meta'
+[1.567s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extensions ['ros']
+[1.567s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'ros'
+[1.567s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extensions ['cmake', 'python']
+[1.567s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'cmake'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(lib/AXI-DMA-UIO-cpp-driver/src) by extension 'python'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extensions ['ignore', 'ignore_ament_install']
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'ignore'
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'ignore_ament_install'
+[1.570s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extensions ['colcon_pkg']
+[1.570s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'colcon_pkg'
+[1.570s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extensions ['colcon_meta']
+[1.570s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'colcon_meta'
+[1.571s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extensions ['ros']
+[1.571s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'ros'
+[1.571s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extensions ['cmake', 'python']
+[1.572s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'cmake'
+[1.572s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI) by extension 'python'
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extensions ['ignore', 'ignore_ament_install']
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'ignore'
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'ignore_ament_install'
+[1.574s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extensions ['colcon_pkg']
+[1.574s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'colcon_pkg'
+[1.574s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extensions ['colcon_meta']
+[1.574s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'colcon_meta'
+[1.575s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extensions ['ros']
+[1.575s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'ros'
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extensions ['cmake', 'python']
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'cmake'
+[1.576s] Level 1:colcon.colcon_core.package_identification:_identify(lib/ReservedMemory-LKM-and-UserSpaceAPI/LKM) by extension 'python'
+[1.577s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.577s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.578s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.734s] ERROR:colcon.colcon_core.extension_point:Exception loading extension 'colcon_core.package_augmentation.python_setup_py': module 'importlib_metadata' has no attribute 'EntryPoints'
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 168, in load_extension_points
+    extension_type = load_extension_point(name, value, group)
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 208, in load_extension_point
+    return EntryPoint(name, value, group).load()
+  File "/usr/lib/python3.8/importlib/metadata.py", line 77, in load
+    module = import_module(match.group('module'))
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 848, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_augmentation/python_setup_py.py", line 9, in <module>
+    from colcon_python_setup_py.package_identification.python_setup_py import \
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 9, in <module>
+    import setuptools
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/__init__.py", line 27, in <module>
+    from .dist import Distribution
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/dist.py", line 30, in <module>
+    from . import (
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/_entry_points.py", line 45, in <module>
+    def validate(eps: metadata.EntryPoints):
+AttributeError: module 'importlib_metadata' has no attribute 'EntryPoints'
+
+[1.748s] ERROR:colcon.colcon_core.extension_point:Exception loading extension 'colcon_core.package_augmentation.ros_ament_python': module 'importlib_metadata' has no attribute 'EntryPoints'
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 168, in load_extension_points
+    extension_type = load_extension_point(name, value, group)
+  File "/usr/lib/python3/dist-packages/colcon_core/extension_point.py", line 208, in load_extension_point
+    return EntryPoint(name, value, group).load()
+  File "/usr/lib/python3.8/importlib/metadata.py", line 77, in load
+    module = import_module(match.group('module'))
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1014, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 975, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 671, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 848, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/usr/lib/python3/dist-packages/colcon_ros/package_augmentation/ros_ament_python.py", line 8, in <module>
+    from colcon_python_setup_py.package_identification.python_setup_py \
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 9, in <module>
+    import setuptools
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/__init__.py", line 27, in <module>
+    from .dist import Distribution
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/dist.py", line 30, in <module>
+    from . import (
+  File "/usr/local/lib/python3.8/dist-packages/setuptools/_entry_points.py", line 45, in <module>
+    def validate(eps: metadata.EntryPoints):
+AttributeError: module 'importlib_metadata' has no attribute 'EntryPoints'
+
+[1.756s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.756s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.767s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/mp4d/ros2ws/install
+[1.775s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 177 installed packages in /opt/ros/foxy
+[1.786s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.076s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.084s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.085s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.085s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.086s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.086s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.115s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[2.116s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.116s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.117s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.121s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[2.121s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.134s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.136s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/src/install/local_setup.ps1'
+[2.150s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mp4d/ros2ws/src/install/_local_setup_util_ps1.py'
+[2.170s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/src/install/setup.ps1'
+[2.182s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/src/install/local_setup.sh'
+[2.190s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mp4d/ros2ws/src/install/_local_setup_util_sh.py'
+[2.196s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/src/install/setup.sh'
+[2.209s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/src/install/local_setup.bash'
+[2.217s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/src/install/setup.bash'
+[2.229s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mp4d/ros2ws/src/install/local_setup.zsh'
+[2.236s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mp4d/ros2ws/src/install/setup.zsh'

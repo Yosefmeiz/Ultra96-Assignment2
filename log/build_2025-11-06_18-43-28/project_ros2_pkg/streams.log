@@ -1,0 +1,10 @@
+[0.078s] Invoking command in '/home/mp4d/ros2ws/build/project_ros2_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
+[0.234s] CMake Error at CMakeLists.txt:37:
+[0.239s]   Parse error.  Function missing ending ")".  End of file reached.
+[0.241s] 
+[0.242s] -- Configuring incomplete, errors occurred!
+[0.243s] See also "/home/mp4d/ros2ws/build/project_ros2_pkg/CMakeFiles/CMakeOutput.log".
+[0.244s] See also "/home/mp4d/ros2ws/build/project_ros2_pkg/CMakeFiles/CMakeError.log".
+[0.251s] 
+[0.266s] make: *** [Makefile:310: cmake_check_build_system] Error 1
+[0.268s] Invoked command in '/home/mp4d/ros2ws/build/project_ros2_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/mp4d/ros2ws/build/project_ros2_pkg -- -j4 -l4
